@@ -22,18 +22,26 @@
       "eyebrow": "Línea general de personalización",
       "title": "Una puerta amplia para proyectos de grabado láser que no caben en una sola categoría",
       "paragraphs": [
-        "Ofrecemos soluciones de grabado láser industrial y comercial en CDMX, con la versatilidad de trabajar sobre una amplia gama de materiales como acero, aluminio, maderas finas, acrílicos de alto impacto, cuero legítimo y vidrio. Nuestra tecnología de punta (láser CO₂ y fibra) garantiza un marcado indeleble y de alta definición.",
+        "Hacemos grabado láser en CDMX sobre materiales como metal, madera, espejos, acrílico, cuero y plástico. El resultado depende de cada material, así que lo revisamos según tu pieza.",
         [
           "En Laser Inova usamos esta línea para atender proyectos que pueden involucrar ",
           {
             "strong": "madera, metal, espejos, acrílico u otros materiales"
           },
-          ", dependiendo del objetivo visual, funcional o comercial de la pieza. Esta versatilidad nos permite cubrir desde la serialización de placas técnicas e industriales hasta la personalización masiva de artículos promocionales con un registro micrométrico perfecto. “grabado láser”, “personalización láser” o “proyectos especiales”."
+          ", según el objetivo visual, funcional o comercial de la pieza: desde placas con números de serie hasta artículos promocionales."
         ],
         [
-          "También sirve para clientes que quieren entender primero la posibilidad general del servicio y luego aterrizar la solución específica. Proveemos asesoría experta en la selección del tipo de grabado adecuado según el material y el uso final de la pieza, asegurando un óptimo contraste. usuarios que todavía no saben si necesitan ",
+          "También sirve si todavía no sabes si necesitas ",
           {
             "strong": "grabado en madera, metal, espejo o una combinación de líneas"
+          },
+          ". Te orientamos según el material y el uso final de la pieza."
+        ],
+        [
+          "Si necesitas identificar piezas con DataMatrix, códigos QR o números de serie, conoce el servicio de ",
+          {
+            "link": "marcaje láser en acero inoxidable",
+            "href": "/subpages/marcaje_laser_acero.html"
           },
           "."
         ]
@@ -44,7 +52,7 @@
       "eyebrow": "Aplicaciones",
       "title": "¿Para qué tipo de proyecto sirve el grabado láser?",
       "paragraphs": [
-        "Nuestra planta cuenta con múltiples estaciones de grabado láser simultáneas, lo que nos permite resolver proyectos con la mayor velocidad de entrega de la CDMX, cumpliendo con los estándares de calidad más rigurosos del sector corporativo."
+        "Atendemos proyectos personales y de empresas, por pieza o por volumen. Podemos hacer pruebas antes de producir."
       ],
       "cards": [
         {
@@ -154,11 +162,11 @@
     "items": [
       {
         "q": "¿Qué diferencia tiene esta página con las de madera, metal o espejo?",
-        "a": "Brindamos soluciones integrales de marcado láser sobre cualquier tipo de sustrato físico, adaptándonos al diseño y tolerancias que exijan sus planos o manuales de identidad corporativa."
+        "a": "Esta es la página general de grabado láser. Las de madera, metal o espejo explican cada material con más detalle."
       },
       {
         "q": "¿Sirve si todavía no sé en qué material quiero hacer mi proyecto?",
-        "a": "Por supuesto. Nuestro departamento de diseño e ingeniería le asesorará para determinar qué tecnología (fibra, CO₂ o UV) ofrece el mejor contraste y acabado estético según el material de su proyecto."
+        "a": "Sí. Cuéntanos qué quieres hacer y te orientamos sobre el material y la técnica según el proyecto."
       },
       {
         "q": "¿El grabado láser solo es para regalos?",
