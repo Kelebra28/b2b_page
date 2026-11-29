@@ -4,7 +4,7 @@ import { imageHost } from "@/lib/store-photo";
 /**
  * Cliente del catálogo. Consume la API pública de solo lectura del CRM (servidor a servidor).
  * Nunca se conecta a la base de datos ni a los proveedores. La llave vive solo en variables de entorno del servidor.
- * Cada consulta se cachea 10 min (stale-while-revalidate) para que los visitantes no peguen al CRM.
+ * El catálogo se cachea 1 hora (stale-while-revalidate): cada llamada gasta CPU del plan del CRM en Vercel.
  */
 
 export type Product = {
@@ -26,6 +26,11 @@ export type Product = {
   stock?: number;
 };
 export type Category = { name: string; slug: string };
+
+/** Cuánto vive el catálogo guardado. Las existencias en vivo de la ficha tienen su propio plazo (ver getLiveStock). */
+const CATALOG_LIFE = { stale: 300, revalidate: 3600, expire: 86400 };
+/** Páginas del catálogo que se piden a la vez: en ráfaga, Vercel abre más instancias y cada una vuelve a cargar todo. */
+const PARALLEL_PAGES = 3;
 
 /** El CRM trae algunas categorías en MAYÚSCULAS ("BEBIDAS"): se muestran como "Bebidas". */
 const prettyName = (n: string) => (n === n.toUpperCase() ? n.toLowerCase().replace(/^\p{L}/u, (c) => c.toUpperCase()) : n);
@@ -65,7 +70,7 @@ async function get<T>(path: string): Promise<T | null> {
 
 export async function getCategories(): Promise<Category[]> {
   "use cache";
-  cacheLife({ stale: 300, revalidate: 600, expire: 86400 });
+  cacheLife(CATALOG_LIFE);
   const data = await get<{ categories: Category[] }>("/categories");
   // Con la tienda configurada, una lista vacía es una falla del CRM: que no se guarde (ni se publiquen páginas 404 en el build).
   if (data && !data.categories.length) throw new Error("Catálogo: categorías vacías");
@@ -73,21 +78,28 @@ export async function getCategories(): Promise<Category[]> {
   return (data?.categories ?? []).filter((c) => c.slug !== "-ninguna-subfamilia-").map((c) => ({ ...c, name: prettyName(c.name) }));
 }
 
-/** Todos los productos (de una categoría, o de todas las publicadas). */
-export async function getProducts(category?: string): Promise<Product[]> {
+/** El catálogo publicado completo. Es la única lectura de la lista al CRM. */
+async function getAllProducts(): Promise<Product[]> {
   "use cache";
-  cacheLife({ stale: 300, revalidate: 600, expire: 86400 });
-  const fetchPage = (page: number) => {
-    const q = new URLSearchParams({ limit: "60", page: String(page) });
-    if (category) q.set("category", category);
-    return get<{ products: Product[]; total: number }>(`/products?${q}`);
-  };
-  // La primera página dice cuántas hay en total; las demás se piden TODAS A LA VEZ (en frío, de ~11 s a ~1 s).
+  cacheLife(CATALOG_LIFE);
+  const fetchPage = (page: number) => get<{ products: Product[]; total: number }>(`/products?limit=60&page=${page}`);
+  // La primera página dice cuántas hay en total; las demás se piden de pocas en pocas.
   const first = await fetchPage(1);
   if (!first) return [];
   const pages = Math.min(50, Math.ceil(first.total / 60));
-  const rest = await Promise.all(Array.from({ length: Math.max(0, pages - 1) }, (_, i) => fetchPage(i + 2)));
-  return [first, ...rest].flatMap((d) => d?.products ?? []).map(prettyProduct);
+  const results = [first];
+  for (let page = 2; page <= pages; page += PARALLEL_PAGES) {
+    const size = Math.min(PARALLEL_PAGES, pages - page + 1);
+    const batch = await Promise.all(Array.from({ length: size }, (_, i) => fetchPage(page + i)));
+    results.push(...batch.filter((d) => d !== null));
+  }
+  return results.flatMap((d) => d.products).map(prettyProduct);
+}
+
+/** Todos los productos (de una categoría, o de todas las publicadas). Las categorías salen de la lista completa. */
+export async function getProducts(category?: string): Promise<Product[]> {
+  const all = await getAllProducts();
+  return category ? all.filter((p) => p.category.slug === category) : all;
 }
 
 export const countBy = (products: Product[]) =>
@@ -95,7 +107,7 @@ export const countBy = (products: Product[]) =>
 
 export async function getProduct(slug: string): Promise<Product | null> {
   "use cache";
-  cacheLife({ stale: 300, revalidate: 600, expire: 86400 });
+  cacheLife(CATALOG_LIFE);
   if (!/^[a-z0-9-]{1,80}$/.test(slug)) return null;
   const p = (await get<{ product: Product }>(`/products/${slug}`))?.product;
   return p ? prettyProduct(p) : null;
