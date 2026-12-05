@@ -29,7 +29,7 @@ export function getWhatsAppMessages(): WhatsAppMessages {
     if (t) paths[s.path] = t;
   }
   for (const p of Object.values(posts)) {
-    const t = textOf(p.hero.primary.href);
+    const t = p.hero && textOf(p.hero.primary.href);
     if (t) paths[p.path] = t;
   }
   void blogIndex;

@@ -5,11 +5,11 @@ import { Header } from "@/components/organisms/Header";
 import { PostGrid } from "@/components/organisms/PostGrid";
 import { ServiceHero } from "@/components/organisms/ServiceHero";
 import { ServiceSection } from "@/components/organisms/ServiceSection";
-import type { BlogIndex } from "@/content/blog";
+import type { BlogIndex, PostCard } from "@/content/blog";
 import { localBusinessLd, siteUrl } from "@/content/site";
 
 /** Template: índice del blog (hero, introducción, listado de artículos y CTA). */
-export function BlogIndexPage({ blog }: { blog: BlogIndex }) {
+export function BlogIndexPage({ blog, posts: all }: { blog: BlogIndex; posts: PostCard[] }) {
   const ld = {
     "@context": "https://schema.org",
     "@graph": [
@@ -24,13 +24,13 @@ export function BlogIndexPage({ blog }: { blog: BlogIndex }) {
     ],
   };
   // Más recientes primero.
-  const posts = [...blog.posts].sort((a, b) => b.date.localeCompare(a.date));
+  const posts = [...all].sort((a, b) => b.date.localeCompare(a.date));
   return (
     <>
       <a className="skip-link" href="#main-content">Saltar al contenido principal</a>
       <Header />
       <main id="main-content">
-        <ServiceHero hero={blog.hero} />
+        {blog.hero && <ServiceHero hero={blog.hero} />}
         {blog.sections.map((s, i) => (
           <ServiceSection key={i} section={s} index={i} />
         ))}

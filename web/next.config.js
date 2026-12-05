@@ -6,7 +6,7 @@ const csp = [
   "default-src 'self'",
   "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com",
   "style-src 'self' 'unsafe-inline'",
-  "img-src 'self' data: blob: https://images.unsplash.com https://img.laserinova.com https://www.google-analytics.com https://*.googletagmanager.com https://*.google.com https://*.gstatic.com https://*.googleapis.com",
+  "img-src 'self' data: blob: https://images.unsplash.com https://img.laserinova.com https://*.public.blob.vercel-storage.com https://www.google-analytics.com https://*.googletagmanager.com https://*.google.com https://*.gstatic.com https://*.googleapis.com",
   "font-src 'self' data:",
   "connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com",
   "frame-src https://www.google.com",
@@ -35,6 +35,7 @@ const nextConfig = {
     remotePatterns: [
       { protocol: "https", hostname: "images.unsplash.com" },
       { protocol: "https", hostname: "img.laserinova.com" }, // fotos de la tienda (disco de Hostinger)
+      { protocol: "https", hostname: "*.public.blob.vercel-storage.com", pathname: "/uploads/**" }, // imágenes del blog del CRM
     ],
   },
   partialPrefetching: true,

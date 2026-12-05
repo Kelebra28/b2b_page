@@ -1,4 +1,5 @@
-# Laser Inova
+/** Texto de /llms.txt. Los artículos del CRM se agregan al final de la sección Blog (app/llms.txt/route.ts). */
+export const llmsHead = `# Laser Inova
 
 > Taller de maquila en Ciudad de México (CDMX) especializado en corte láser, grabado láser, impresión en cama plana UV, impresión en lona y vinil de gran formato, y producción de promocionales y regalos empresariales. Atiende a empresas, agencias, eventos y proyectos de volumen (B2B) y también a clientes con proyectos personalizados.
 
@@ -48,4 +49,6 @@
 - [Vinil impreso decorativo y comercial](https://www.laserinova.com/blog/vinil-impreso-decorativo-comercial.html)
 - [Grabado de metal en volumen](https://www.laserinova.com/blog/grabado-metal-volumen.html)
 - [Grabado de madera para eventos](https://www.laserinova.com/blog/grabado-madera-eventos.html)
-- [Grabado en vivo para activaciones](https://www.laserinova.com/blog/grabado-en-vivo-activaciones.html)
+- [Grabado en vivo para activaciones](https://www.laserinova.com/blog/grabado-en-vivo-activaciones.html)`;
+
+export const llmsTail = ``;

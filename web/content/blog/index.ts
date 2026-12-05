@@ -22,14 +22,16 @@ type Text = string | RichText;
 export type ArticleBlock =
   | { type: "p"; text: Text }
   | { type: "h3"; text: string }
-  | { type: "ul" | "ol"; items: Text[] };
+  | { type: "ul" | "ol"; items: Text[] }
+  | { type: "table"; head: string[]; rows: Text[][] };
 
 /** Artículo editorial (formato nuevo): el template lo muestra como artículo y no como landing. */
 export type Article = {
   title: string; dek: string; author: string;
   /** ISO (AAAA-MM-DD) y su etiqueta legible. */
   date: string; dateLabel: string; readingMinutes: number;
-  image: { src: string; alt: string };
+  updated?: string; updatedLabel?: string;
+  image: { src: string; alt: string } | null;
   sections: { id: string; heading: string; body: ArticleBlock[] }[];
   related: { label: string; href: string }[];
 };
@@ -41,7 +43,8 @@ export type BlogPost = {
   meta: Meta;
   /** JSON-LD BlogPosting original. */
   ld: Record<string, unknown> | null;
-  hero: Hero;
+  /** Solo los artículos en formato anterior; los editoriales y los del CRM no lo necesitan. */
+  hero?: Hero;
   sections: ServiceSection[];
   faqs?: Faq;
   cta?: Cta;
@@ -49,7 +52,7 @@ export type BlogPost = {
 
 export type PostCard = {
   slug: string; title: string; excerpt: string; date: string; dateLabel: string; badge: string;
-  image: { src: string; alt: string }; linkLabel: string;
+  image: { src: string; alt: string } | null; linkLabel: string;
 };
 
 export type BlogIndex = BlogPost & { posts: PostCard[]; postsHeading: { id: string; eyebrow: string; title: string; text: string } };
@@ -57,7 +60,7 @@ export type BlogIndex = BlogPost & { posts: PostCard[]; postsHeading: { id: stri
 const words = (x: unknown): number => (typeof x === "string" ? x.split(/\s+/).filter(Boolean).length : Array.isArray(x) ? x.reduce<number>((n, y) => n + words(y), 0) : x && typeof x === "object" ? Object.values(x).reduce<number>((n, y) => n + words(y), 0) : 0);
 
 /** Schema BlogPosting + BreadcrumbList de un artículo en formato nuevo (autor, fechas e imagen salen del contenido). */
-const articleLd = (p: BlogPost): Record<string, unknown> => {
+export const articleLd = (p: BlogPost): Record<string, unknown> => {
   const a = p.article!;
   const url = `${siteUrl}${p.path}`;
   return {
@@ -65,8 +68,8 @@ const articleLd = (p: BlogPost): Record<string, unknown> => {
     "@graph": [
       {
         "@type": "BlogPosting", headline: a.title, description: p.meta.description, inLanguage: "es-MX",
-        datePublished: a.date, dateModified: a.date, mainEntityOfPage: url, url,
-        image: a.image.src.startsWith("http") ? a.image.src : `${siteUrl}${a.image.src}`, wordCount: words(a.sections),
+        datePublished: a.date, dateModified: a.updated ?? a.date, mainEntityOfPage: url, url,
+        image: !a.image ? `${siteUrl}/og-laser-inova.png` : a.image.src.startsWith("http") ? a.image.src : `${siteUrl}${a.image.src}`, wordCount: words(a.sections),
         author: { "@type": "Organization", name: a.author, url: siteUrl },
         publisher: { "@type": "Organization", name: site.name, url: siteUrl },
       },
@@ -85,7 +88,7 @@ const articleLd = (p: BlogPost): Record<string, unknown> => {
 const fix = (p: BlogPost): BlogPost => ({
   ...p,
   ld: p.article ? articleLd(p) : p.ld,
-  hero: { ...p.hero, primary: fixLink(p.hero.primary), secondary: fixLink(p.hero.secondary) },
+  hero: p.hero && { ...p.hero, primary: fixLink(p.hero.primary), secondary: fixLink(p.hero.secondary) },
   cta: p.cta ? { ...p.cta, primary: fixLink(p.cta.primary), secondary: fixLink(p.cta.secondary) } : undefined,
 });
 

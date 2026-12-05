@@ -3,12 +3,13 @@ import { postSlugs } from "@/content/blog";
 import { serviceSlugs } from "@/content/services";
 import { cookiesRoute, privacyRoute } from "@/content/legal";
 import { siteUrl } from "@/content/site";
+import { getCrmEntries } from "@/lib/blog-crm";
 import { getCategories, getProducts, pickIndexable } from "@/lib/catalog";
 
 /** URLs canónicas (con .html en servicios). */
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // La tienda es opcional: si el CRM no responde, el sitemap sigue saliendo sin esas URLs.
-  const [categories, products] = await Promise.all([getCategories().catch(() => []), getProducts().catch(() => [])]);
+  const [categories, products, crmPosts] = await Promise.all([getCategories().catch(() => []), getProducts().catch(() => []), getCrmEntries()]);
   const store: MetadataRoute.Sitemap = categories.length
     ? [
         { url: `${siteUrl}/tienda`, changeFrequency: "weekly", priority: 0.7 },
@@ -24,6 +25,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...serviceSlugs.map((s) => ({ url: `${siteUrl}/subpages/${s}.html`, changeFrequency: "monthly" as const, priority: 0.8 })),
     { url: `${siteUrl}/blog.html`, changeFrequency: "weekly", priority: 0.7 },
     ...postSlugs.map((s) => ({ url: `${siteUrl}/blog/${s}.html`, changeFrequency: "monthly" as const, priority: 0.6 })),
+    ...crmPosts.map((p) => ({ url: `${siteUrl}/blog/${p.slug}.html`, lastModified: p.updatedAt, changeFrequency: "monthly" as const, priority: 0.6 })),
     ...store,
     { url: `${siteUrl}${privacyRoute}`, changeFrequency: "yearly" as const, priority: 0.2 },
     { url: `${siteUrl}${cookiesRoute}`, changeFrequency: "yearly" as const, priority: 0.2 },

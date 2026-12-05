@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { BlogIndexPage } from "@/components/templates/BlogIndexPage";
 import { blogIndex } from "@/content/blog";
 import { siteUrl } from "@/content/site";
+import { getCrmCards } from "@/lib/blog-crm";
 
 const m = blogIndex.meta;
 /** Google tiene indexada /blog.html: esa es la URL canónica (/blog responde lo mismo, con canonical a /blog.html). */
@@ -24,6 +25,7 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image", title: m.twitterTitle || m.ogTitle, description: m.twitterDescription || m.ogDescription, images: [`${siteUrl}/og-laser-inova.png`] },
 };
 
-export default function BlogRoute() {
-  return <BlogIndexPage blog={blogIndex} />;
+export default async function BlogRoute() {
+  const crm = await getCrmCards();
+  return <BlogIndexPage blog={blogIndex} posts={[...blogIndex.posts, ...crm]} />;
 }

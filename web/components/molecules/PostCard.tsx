@@ -9,7 +9,7 @@ type Props = {
   badge: string;
   date: string;
   dateLabel: string;
-  image: { src: string; alt: string };
+  image: { src: string; alt: string } | null;
   linkLabel: string;
 };
 
@@ -18,8 +18,8 @@ export function PostCard({ href, title, excerpt, badge, date, dateLabel, image, 
   return (
     <article className={styles.card}>
       <div className={styles.media}>
-        <Image src={image.src} alt={image.alt} fill sizes="(max-width: 700px) 90vw, (max-width: 1100px) 45vw, 380px" />
-        <span className={styles.badge}>{badge}</span>
+        {image && <Image src={image.src} alt={image.alt} fill sizes="(max-width: 700px) 90vw, (max-width: 1100px) 45vw, 380px" />}
+        {badge && <span className={styles.badge}>{badge}</span>}
       </div>
       <div className={styles.body}>
         <time className={styles.date} dateTime={date}>{dateLabel}</time>

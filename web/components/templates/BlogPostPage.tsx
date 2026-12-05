@@ -23,7 +23,7 @@ export function BlogPostPage({ post }: { post: BlogPost }) {
           <ArticleBody article={post.article} />
         ) : (
           <>
-            <ServiceHero hero={post.hero} />
+            {post.hero && <ServiceHero hero={post.hero} />}
             {post.sections.map((s, i) => (
               <ServiceSection key={i} section={s} index={i} />
             ))}

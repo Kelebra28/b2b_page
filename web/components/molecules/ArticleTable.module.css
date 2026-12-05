@@ -1,0 +1,5 @@
+.wrap { margin: 0 0 1.4rem; overflow-x: auto; border: 1px solid var(--ink-a9); border-radius: var(--radius-md); }
+.table { width: 100%; border-collapse: collapse; text-align: left; font-size: var(--fs-md); line-height: 1.5; }
+.table th { padding: 0.8rem 1rem; background: var(--surface-900); color: var(--white); font-size: var(--fs-sm); font-weight: 700; }
+.table td { min-width: 9rem; padding: 0.8rem 1rem; vertical-align: top; color: var(--text-body); border-top: 1px solid var(--ink-a6); }
+.table a { color: var(--primary); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
