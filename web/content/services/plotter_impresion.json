@@ -182,15 +182,15 @@
       ],
       "examples": [
         {
-          "src": "/img/subpages/plotter/lonas.jpg",
-          "alt": "Lona impresa para publicidad o evento",
+          "src": "/img/blog/impresion-lona-gran-formato.webp",
+          "alt": "Ilustración de una lona publicitaria de gran formato con ojillos",
           "title": "Lonas impresas",
           "text": "Material visual para anuncios, promociones, eventos y comunicación de marca.",
           "machine": false
         },
         {
-          "src": "/img/subpages/plotter/activacoines.jpg",
-          "alt": "Branding visual impreso para evento o activación",
+          "src": "/img/trabajos/calcomanias-vinil.webp",
+          "alt": "Calcomanías de vinil producidas en el taller de Laser Inova",
           "title": "Branding para eventos",
           "text": "Visuales, fondos y materiales impresos para activaciones o presencia de marca.",
           "machine": false
@@ -203,8 +203,8 @@
           "machine": false
         },
         {
-          "src": "/img/subpages/plotter/gran_formato.jpg",
-          "alt": "Publicidad gran formato para proyecto visual",
+          "src": "/img/blog/impresion-publicidad.webp",
+          "alt": "Ilustración de un plotter imprimiendo un rollo con bandas de color",
           "title": "Gran formato",
           "text": "Soluciones visuales de mayor escala para presencia e impacto físico.",
           "machine": false
