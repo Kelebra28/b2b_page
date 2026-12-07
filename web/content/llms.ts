@@ -26,11 +26,11 @@ export const llmsHead = `# Laser Inova
 - [Impresión cama plana UV](https://www.laserinova.com/subpages/impresion_cama_plana_uv.html): impresión directa sobre rígidos como acrílico, plástico, madera y metal.
 - [Plotter, cama plana UV e impresión](https://www.laserinova.com/subpages/plotter_impresion.html): lonas, vinil y rígidos.
 - [Impresión en lona gran formato](https://www.laserinova.com/subpages/lona_gran_formato.html): lonas para fachadas, eventos y publicidad exterior.
-- [Vinil impreso y rotulación comercial](https://www.laserinova.com/subpages/vinil_instalacion.html): vinil decorativo y microperforado con instalación.
+- [Vinil impreso y vinil de corte](https://www.laserinova.com/subpages/vinil_instalacion.html): vinil decorativo y microperforado; sin instalación.
 - [Rígidos y señalética](https://www.laserinova.com/subpages/rigidos_senaletica.html): impresión en acrílico, estireno y PVC.
 - [Señalética para oficinas](https://www.laserinova.com/subpages/senaletica_oficinas.html): placas en acrílico y señalización interior.
 - [Displays y materiales visuales](https://www.laserinova.com/subpages/displays_materiales_visuales.html): MDF, acrílico y material POP.
-- [Displays y backdrops para eventos](https://www.laserinova.com/subpages/displays_eventos.html): backdrops, X-banners, roll-ups y stands.
+- [Impresión para backdrops, banners y stands](https://www.laserinova.com/subpages/displays_eventos.html): impresión en lona y vinil; no se fabrican ni venden estructuras.
 
 ## Soluciones para empresas
 

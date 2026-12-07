@@ -68,7 +68,7 @@ export const faqPage: {
         },
         {
           q: "¿Hacen envíos o instalación?",
-          a: "Hacemos entregas locales y coordinamos envíos. En proyectos de gran formato ofrecemos instalación en CDMX y Estado de México.",
+          a: "Hacemos entregas locales y coordinamos envíos. No ofrecemos instalación: entregamos tu pedido listo para colocar.",
         },
       ],
     },

@@ -62,7 +62,7 @@ export const about: {
       cards: [
         { title: "Corte y maquila", text: "Corte láser en metal, acrílico y madera, y maquila de volumen para empresas y agencias." },
         { title: "Grabado láser", text: "Grabado en metal, madera, espejos, cuero y plástico para personalizar piezas y regalos." },
-        { title: "Impresión y gran formato", text: "Cama plana UV, plotter, lona y vinil para campañas, puntos de venta y rotulación." },
+        { title: "Impresión y gran formato", text: "Cama plana UV, plotter, lona y vinil para campañas, puntos de venta." },
         { title: "Señalética y displays", text: "Señalética para oficinas e industria, y displays para eventos y exhibición." },
         { title: "Regalos y promocionales", text: "Promocionales, kits de bienvenida y regalos empresariales personalizados." },
       ],

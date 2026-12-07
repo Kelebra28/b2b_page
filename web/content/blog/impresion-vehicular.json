@@ -30,7 +30,7 @@
   },
   "sections": [],
   "hero": {
-    "eyebrow": "Flotillas · Rotulación · Branding",
+    "eyebrow": "Flotillas · Vinil · Branding",
     "title": "Impresión para Publicidad en Autos y Flotillas",
     "text": "Transforma los vehículos de tu empresa en anuncios rodantes 24/7. Un esquema rentable de branding corporativo con viniles de larga duración y resistencia a la intemperie.",
     "primary": {
@@ -47,14 +47,14 @@
   },
   "cta": {
     "eyebrow": "Cotización",
-    "title": "¿Quieres rotular tus vehículos?",
-    "text": "Cuéntanos qué tipo de vehículo es, cuántas unidades son y si ya tienes diseño. Te respondemos con una propuesta.",
+    "title": "¿Necesitas vinil para tus vehículos?",
+    "text": "Cuéntanos qué tipo de vehículo es, cuántas unidades son y si ya tienes diseño. Te cotizamos la impresión del vinil; no incluye instalación.",
     "primary": {
       "label": "Cotizar por WhatsApp",
-      "href": "https://wa.me/525579398727?text=Hola,%20quiero%20cotizar%20rotulaci%C3%B3n%20de%20veh%C3%ADculos%20o%20flotillas"
+      "href": "https://wa.me/525579398727?text=Hola,%20quiero%20cotizar%20vinil%20impreso%20para%20veh%C3%ADculos"
     },
     "secondary": {
-      "label": "Ver el servicio de vinil e instalación",
+      "label": "Ver el servicio de vinil",
       "href": "/subpages/vinil_instalacion.html"
     }
   },
@@ -209,7 +209,7 @@
     ],
     "related": [
       {
-        "label": "Vinil e instalación",
+        "label": "Vinil impreso y de corte",
         "href": "/subpages/vinil_instalacion.html"
       },
       {
@@ -230,6 +230,10 @@
     "eyebrow": "Preguntas frecuentes",
     "title": "Dudas sobre rotulación de vehículos y flotillas",
     "items": [
+      {
+        "q": "¿Instalan el vinil en los vehículos?",
+        "a": "No. Imprimimos y cortamos el vinil; la aplicación la hace tu instalador."
+      },
       {
         "q": "¿Qué vinil se usa en la carrocería?",
         "a": "Normalmente vinil fundido, que se adapta mejor a curvas y relieves. En superficies planas puede usarse otro tipo de vinil."

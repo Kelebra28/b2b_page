@@ -2,195 +2,179 @@
   "slug": "displays_eventos",
   "path": "/subpages/displays_eventos.html",
   "meta": {
-    "title": "Displays Publicitarios y Backdrops en CDMX | Eventos y Activaciones | Laser Inova",
-    "description": "Soluciones de displays publicitarios en CDMX para eventos y activaciones. Backdrops, X-banners, roll-ups y stands personalizados de alto impacto para marcas.",
-    "keywords": "displays publicitarios CDMX, backdrops para eventos, X-banners para publicidad, stands para exposiciones, material para activaciones de marca, roll-ups publicitarios, banners portátiles, displays para PDV, Laser Inova",
-    "ogTitle": "Displays Publicitarios y Backdrops en CDMX | Laser Inova",
-    "ogDescription": "Impacta en tus eventos con displays y backdrops de alta calidad. Material publicitario portátil para marcas.",
+    "title": "Impresión para Backdrops, Banners y Stands en CDMX | Laser Inova",
+    "description": "Impresión en plotter de lona y vinil para backdrops, X-banners, roll-ups y stands en CDMX. Imprimimos el gráfico; no fabricamos ni vendemos estructuras.",
+    "keywords": "impresión para backdrops CDMX, impresión de lona para eventos, impresión para roll-up, impresión para X-banner, gráficos para stands, vinil impreso para eventos, Laser Inova",
+    "ogTitle": "Impresión para Backdrops, Banners y Stands en CDMX | Laser Inova",
+    "ogDescription": "Imprimimos en lona y vinil los gráficos para tus backdrops, banners y stands. No fabricamos estructuras.",
     "ogImageAlt": "",
     "twitterTitle": "",
     "twitterDescription": ""
   },
   "ld": {
-    "name": "Displays Publicitarios y Eventos",
-    "serviceType": "Fabricación de material para eventos y publicidad portátil",
-    "description": "Servicio de fabricación de displays, backdrops y estructuras publicitarias portátiles para eventos en CDMX."
+    "name": "Impresión para backdrops, banners y stands",
+    "serviceType": "Impresión en plotter de lona y vinil para eventos",
+    "description": "Servicio de impresión en lona y vinil para backdrops, banners y stands en CDMX. No incluye estructuras ni instalación."
   },
   "sections": [
     {
       "theme": "light",
       "id": "soluciones",
-      "eyebrow": "Impacto Instantáneo",
-      "title": "Lleva tu Marca al Centro de la Acción",
+      "eyebrow": "Solo impresión",
+      "title": "Imprimimos los gráficos para tu evento",
       "paragraphs": [
         [
-          "En el dinámico mundo de los eventos en la ",
-          {
-            "strong": "CDMX"
-          },
-          ", la primera impresión es la que cuenta. Los ",
-          {
-            "strong": "displays publicitarios"
-          },
-          " son herramientas esenciales para cualquier marca que busque destacar en una expo, conferencia o activación en punto de venta. En ",
+          "En ",
           {
             "strong": "Laser Inova"
           },
-          ", fabricamos estructuras que no solo son visualmente atractivas, sino también prácticas, duraderas y extremadamente fáciles de montar."
+          " imprimimos en plotter la ",
+          {
+            "strong": "lona y el vinil"
+          },
+          " para tus backdrops, X-banners, roll-ups y stands. ",
+          {
+            "strong": "No fabricamos ni vendemos estructuras, y no instalamos"
+          },
+          ": tú pones la estructura y nosotros el gráfico."
         ],
         [
-          "Desde un imponente ",
-          {
-            "strong": "backdrop para eventos"
-          },
-          " que sirva como fondo de prensa o escenario, hasta ",
-          {
-            "strong": "X-banners"
-          },
-          " y roll-ups portátiles para comunicación rápida, resolvemos tus necesidades de marketing físico con calidad industrial. Utilizamos sustratos de impresión de alta gama que evitan reflejos molestos y garantizan que tus colores luzcan perfectos bajo cualquier tipo de iluminación, asegurando que tu mensaje se transmita con total claridad."
+          "Envíanos las medidas exactas de tu estructura y tu archivo. Si necesitas ayuda con el archivo, la revisamos contigo (puede tener costo extra)."
         ]
       ]
     },
     {
       "theme": "alt",
-      "eyebrow": "Catálogo de Productos",
-      "title": "Estructuras y Materiales para Activaciones",
+      "eyebrow": "Qué imprimimos",
+      "title": "Gráficos en lona y vinil para eventos",
       "cards": [
         {
-          "title": "Backdrops y Fondos",
-          "text": "Estructuras de gran formato para prensa, escenarios o fondos de fotografía corporativa."
+          "title": "Lona para backdrops",
+          "text": "Fondos para prensa, escenario o fotografía, impresos en lona frontlit."
         },
         {
-          "title": "X-Banners",
-          "text": "Solución económica y ultra ligera para señalización informativa y promociones temporales."
+          "title": "Gráficos para X-banner",
+          "text": "Impresión a la medida del X-banner que ya tienes."
         },
         {
-          "title": "Roll-Ups Premium",
-          "text": "Displays autoenrollables de montaje instantáneo, ideales para recepciones y presentaciones."
+          "title": "Gráficos para roll-up",
+          "text": "Impresión de reemplazo o nueva campaña para tu roll-up; el armado corre por tu cuenta."
         },
         {
-          "title": "Counters y Stands",
-          "text": "Mesas de atención y mostradores portátiles para degustaciones o registro en eventos."
+          "title": "Vinil para stands y mostradores",
+          "text": "Vinil impreso para forrar paneles, mostradores o mamparas lisas."
         },
         {
-          "title": "Displays de Mesa",
-          "text": "Pequeñas estructuras para menús, información de producto o señalética de escritorio."
+          "title": "Vinil de corte",
+          "text": "Logotipos y textos sin fondo cortados con plotter."
         },
         {
-          "title": "Material de Activación",
-          "text": "Soluciones personalizadas en rígidos o lona para dinámicas de marca y marketing BTL."
+          "title": "Lonas para activaciones",
+          "text": "Lonas a la medida, con sellado térmico y ojillos si los necesitas."
         }
       ]
     },
     {
       "theme": "dark",
-      "eyebrow": "Calidad que se Nota",
-      "title": "Impresión de Alta Definición y Estructuras Robustas",
+      "eyebrow": "Impresión en plotter",
+      "title": "Lona y vinil a la medida de tu estructura",
       "paragraphs": [
         [
-          "No arriesgues tu imagen con estructuras frágiles que se rompen al primer uso. En ",
+          "Nuestro plotter imprime con tintas ecosolventes. La lona es ",
           {
-            "strong": "Laser Inova"
+            "strong": "frontlit"
           },
-          " seleccionamos herrajes de alta calidad y los combinamos con ",
-          {
-            "strong": "impresión gran formato"
-          },
-          " sobre sustratos premium (lona, tela o vinil) para que tus ",
-          {
-            "strong": "displays para eventos"
-          },
-          " se mantengan firmes y vibrantes durante toda tu jornada."
+          ", de hasta 1.8 m de ancho por pieza; las medidas mayores se hacen por partes y se unen con sellado térmico."
         ]
       ],
       "features": [
-        "Impresión con colores vibrantes y negros profundos",
-        "Fácil sustitución de gráficos para reuso de estructuras",
-        "Asesoría en diseño para máxima visibilidad"
+        "Sellado térmico y ojillos en lona",
+        "Vinil impreso y vinil de corte",
+        "Reimpresión del gráfico para la estructura que ya tienes"
       ],
       "image": {
-        "src": "/img/subpages/display_visuales/display_2.jpg",
-        "alt": "Stands y displays publicitarios de alto impacto"
+        "src": "/img/blog/impresion-lona-gran-formato.webp",
+        "alt": "Ilustración de una lona publicitaria de gran formato con ojillos"
       }
     },
     {
       "theme": "light",
-      "eyebrow": "Ventajas Laser Inova",
-      "title": "¿Por qué elegir nuestros displays publicitarios?",
+      "eyebrow": "Antes de cotizar",
+      "title": "Qué necesitamos de ti",
       "benefits": [
         {
-          "title": "Montaje sin Herramientas",
-          "text": "Nuestros sistemas están diseñados para ser armados por cualquier persona en minutos."
+          "title": "Medidas reales",
+          "text": "Ancho y alto de la estructura o superficie donde irá el gráfico."
         },
         {
-          "title": "Máxima Portabilidad",
-          "text": "Ligeros y compactos, ideales para ser transportados en auto o avión a tus eventos."
+          "title": "Tipo de estructura",
+          "text": "Roll-up, X-banner, araña o marco: así definimos márgenes y acabados."
         },
         {
-          "title": "Rapidez de Producción",
-          "text": "Contamos con stock de estructuras y capacidad de impresión rápida para eventos de última hora."
+          "title": "Archivo",
+          "text": "Tu diseño en la mayor calidad disponible."
         },
         {
-          "title": "Calidad de Imagen",
-          "text": "Resolución fotográfica que permite que tus gráficos se vean perfectos incluso de cerca."
+          "title": "Fecha del evento",
+          "text": "Para confirmarte si llegamos a tiempo antes de producir."
         }
       ]
     }
   ],
   "hero": {
-    "eyebrow": "Marketing · Visibilidad · Portabilidad",
-    "title": "Displays Publicitarios para Eventos en CDMX",
+    "eyebrow": "Plotter · Lona · Vinil",
+    "title": "Impresión para backdrops, banners y stands en CDMX",
     "text": [
-      "Soluciones visuales que se mueven contigo. Fabricación de ",
+      "Imprimimos en ",
       {
-        "strong": "displays, backdrops y estructuras publicitarias"
+        "strong": "lona y vinil"
       },
-      " de alto impacto para ferias, exposiciones y activaciones de marca."
+      " los gráficos para tus eventos. No fabricamos estructuras ni instalamos."
     ],
     "primary": {
-      "label": "Cotizar mi display",
-      "href": "https://wa.me/525579398727?text=Hola,%20quiero%20cotizar%20displays%20publicitarios%20o%20backdrops"
+      "label": "Cotizar mi impresión",
+      "href": "https://wa.me/525579398727?text=Hola,%20quiero%20cotizar%20impresi%C3%B3n%20para%20backdrop%20o%20banner"
     },
     "secondary": {
-      "label": "Ver soluciones",
+      "label": "Ver qué imprimimos",
       "href": "#soluciones"
     },
     "badges": [
-      "Estructuras ligeras y portátiles",
-      "Impresión en alta definición",
-      "Fácil armado y transporte"
+      "Solo impresión",
+      "Lona frontlit y vinil",
+      "Envíos a todo el país"
     ],
     "card": null,
     "image": {
-      "src": "/img/subpages/display_visuales/display_1.jpg",
-      "alt": "Displays publicitarios y backdrops para eventos corporativos"
+      "src": "/img/blog/impresion-campanas-publicitarias-agencias.webp",
+      "alt": "Ilustración de piezas de campaña: valla, exhibidor roll-up, display y muestras de color"
     }
   },
   "faqs": {
     "eyebrow": "Preguntas frecuentes",
-    "title": "Dudas sobre Displays y Material para Eventos",
+    "title": "Dudas sobre impresión para eventos",
     "items": [
       {
-        "q": "¿Venden solo la estructura o también la impresión?",
-        "a": "Entregamos la solución completa: estructura portátil más la impresión de alta calidad ya montada y lista para usarse."
+        "q": "¿Fabrican o venden la estructura del backdrop o stand?",
+        "a": "No. Solo imprimimos el gráfico en lona o vinil; la estructura la consigues por tu cuenta."
+      },
+      {
+        "q": "¿Instalan o arman en el evento?",
+        "a": "No. Entregamos la impresión lista para que tú o tu proveedor la monten."
       },
       {
         "q": "¿Puedo cambiar el gráfico si ya tengo la estructura?",
-        "a": "Sí, la mayoría de nuestros displays permiten la sustitución de la impresión para que puedas reutilizar la estructura en diferentes campañas."
-      },
-      {
-        "q": "¿Cuál es el tiempo de entrega para un backdrop?",
-        "a": "Dependiendo de la complejidad, podemos entregar entre 24 y 72 horas hábiles una vez aprobado el diseño."
+        "a": "Sí. Dinos las medidas exactas y el tipo de estructura e imprimimos el reemplazo."
       }
     ]
   },
   "cta": {
-    "eyebrow": "Cotización de Material",
-    "title": "¿Tienes un evento en puerta en CDMX?",
-    "text": "No dejes pasar la oportunidad de impactar. Cuéntanos qué tipo de display necesitas y nosotros nos encargamos de la fabricación e impresión con calidad premium.",
+    "eyebrow": "Cotización de impresión",
+    "title": "¿Ya tienes la estructura?",
+    "text": "Envíanos las medidas, el tipo de estructura y tu diseño. Te cotizamos la impresión en lona o vinil.",
     "primary": {
       "label": "WhatsApp Ventas",
-      "href": "https://wa.me/525579398727?text=Hola,%20quiero%20cotizar%20un%20proyecto%20de%20displays%20para%20eventos"
+      "href": "https://wa.me/525579398727?text=Hola,%20quiero%20cotizar%20impresi%C3%B3n%20para%20mi%20evento"
     },
     "secondary": {
       "label": "Solicitar Cotización",

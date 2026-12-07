@@ -333,13 +333,13 @@ export const plotterPromo = {
   text: [
     "Potencia la presencia de tu marca con impresión de alta resolución y materiales de grado industrial. En ",
     { strong: "Laser Inova" },
-    " somos especialistas en soluciones integrales de plotter: desde lonas monumentales hasta rotulación de espacios y viniles decorativos premium.",
+    " somos especialistas en soluciones integrales de plotter: desde lonas monumentales hasta viniles impresos y de corte.",
   ] as RichText,
   services: [
-    { icon: "layers", title: "Lona Gran Formato", text: "Frontlit, Mesh y Backlit con sellado térmico y refuerzos.", href: "/subpages/lona_gran_formato.html" },
-    { icon: "window", title: "Vinil e Instalación", text: "Microperforado, decorativo y rotulación vehicular profesional.", href: "/subpages/vinil_instalacion.html" },
+    { icon: "layers", title: "Lona Gran Formato", text: "Lona frontlit con sellado térmico y ojillos.", href: "/subpages/lona_gran_formato.html" },
+    { icon: "window", title: "Vinil Impreso y de Corte", text: "Microperforado, decorativo y vinil para vehículos.", href: "/subpages/vinil_instalacion.html" },
     { icon: "sign", title: "Rígidos y Señalética", text: "Impresión directa y rotulado sobre Acrílico, PVC y Estireno.", href: "/subpages/rigidos_senaletica.html" },
-    { icon: "display", title: "Displays y Eventos", text: "Backdrops, X-banners y displays publicitarios de alto impacto.", href: "/subpages/displays_eventos.html" },
+    { icon: "display", title: "Displays y Eventos", text: "Impresión para backdrops, banners y stands (sin estructura).", href: "/subpages/displays_eventos.html" },
   ] as { icon: IconName; title: string; text: string; href: string }[],
   primary: {
     label: "Cotizar Proyecto de Impresión",
@@ -352,8 +352,7 @@ export const plotterPromo = {
     specs: [
       "Alta Resolución 1440 DPI",
       "Tintas Eco-Solventes y UV",
-      "Ancho hasta 3.20m",
-      "Instalación en CDMX y EdoMex",
+      "Lona hasta 1.8 m de ancho por pieza",
     ],
   },
 };
@@ -520,8 +519,8 @@ export const directory = {
         { label: "DTF UV (stickers)", href: "/subpages/impresion_dtf_uv.html" },
         { label: "Plotter e Impresión", href: "/subpages/plotter_impresion.html" },
         { label: "Lona Gran Formato", href: "/subpages/lona_gran_formato.html" },
-        { label: "Vinil e instalación", href: "/subpages/vinil_instalacion.html" },
-        { label: "Displays para eventos", href: "/subpages/displays_eventos.html" },
+        { label: "Vinil impreso y de corte", href: "/subpages/vinil_instalacion.html" },
+        { label: "Impresión para eventos", href: "/subpages/displays_eventos.html" },
       ],
     },
   ] as { icon: IconName; title: string; text: string; links: { label: string; href: string }[] }[],

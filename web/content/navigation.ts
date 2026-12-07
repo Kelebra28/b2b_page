@@ -44,7 +44,7 @@ export const serviceGroups: ServiceGroup[] = [
       { label: "DTF UV (stickers)", href: "/subpages/impresion_dtf_uv.html" },
       { label: "Plotter e impresión", href: "/subpages/plotter_impresion.html" },
       { label: "Lona gran formato", href: "/subpages/lona_gran_formato.html" },
-      { label: "Vinil y rotulación", href: "/subpages/vinil_instalacion.html" },
+      { label: "Vinil impreso y de corte", href: "/subpages/vinil_instalacion.html" },
     ],
   },
   {
