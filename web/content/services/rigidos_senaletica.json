@@ -4,7 +4,7 @@
   "meta": {
     "title": "Rígidos y Señalética Industrial en CDMX | Impresión en Acrílico y PVC | Laser Inova",
     "description": "Soluciones de impresión en rígidos y señalética corporativa en CDMX. Especialistas en señalización de seguridad, impresión en acrílico, estireno y PVC para empresas.",
-    "keywords": "impresión en rígidos CDMX, señalética corporativa, señalética industrial, señalización de seguridad, impresión en acrílico, impresión en PVC, estireno impreso, señalética de oficinas, señalética reglamentaria, Laser Inova",
+    "keywords": "impresión en rígidos CDMX, señalética corporativa, señalética industrial, señalización de seguridad, impresión en acrílico, impresión en PVC, estireno impreso, señalética de oficinas, Laser Inova",
     "ogTitle": "Rígidos y Señalética Industrial en CDMX | Laser Inova",
     "ogDescription": "Señalética profesional y soluciones de impresión en materiales rígidos para industria y oficinas.",
     "ogImageAlt": "",
@@ -14,7 +14,7 @@
   "ld": {
     "name": "Rígidos y Señalética Industrial",
     "serviceType": "Fabricación de señalética e impresión industrial",
-    "description": "Servicio de fabricación de señalética corporativa, industrial y reglamentaria en CDMX."
+    "description": "Servicio de fabricación de señalética corporativa e industrial en CDMX."
   },
   "sections": [
     {
@@ -32,14 +32,14 @@
           {
             "strong": "Laser Inova"
           },
-          ", nos especializamos en la creación de sistemas de señalización que combinan funcionalidad con estética de marca. Desde señalética de protección civil reglamentaria hasta directorios corporativos en acrílico de alta gama, resolvemos cada necesidad con precisión industrial."
+          ", nos especializamos en la creación de sistemas de señalización que combinan funcionalidad con estética de marca. Desde rutas de evacuación hasta directorios corporativos en acrílico de alta gama, resolvemos cada necesidad con precisión industrial."
         ],
         [
           "Nuestra capacidad de ",
           {
             "strong": "impresión en rígidos"
           },
-          " nos permite trabajar con una amplia gama de sustratos como PVC (Sintra), Estireno, Acrílico y Alucobond. Esto garantiza que cada pieza tenga la rigidez y resistencia necesarias para su entorno, ya sea en el interior de una oficina de lujo o en el ambiente exigente de una planta industrial. Entendemos las normativas vigentes y ayudamos a tu empresa a cumplirlas con diseños modernos y materiales de primera calidad."
+          " nos permite trabajar con una amplia gama de sustratos como PVC (Sintra), Estireno, Acrílico y Alucobond. Esto garantiza que cada pieza tenga la rigidez y resistencia necesarias para su entorno, ya sea en el interior de una oficina de lujo o en el ambiente exigente de una planta industrial."
         ]
       ]
     },
@@ -62,7 +62,7 @@
         },
         {
           "title": "Señalética de Seguridad",
-          "text": "Cumplimiento de normas de protección civil: rutas de evacuación, extintores y zonas de riesgo."
+          "text": "Rutas de evacuación, extintores y zonas de riesgo, según el diseño y los colores que nos indiques."
         },
         {
           "title": "Identidad de Oficinas",
@@ -108,8 +108,8 @@
       "title": "¿Por qué confiar en nosotros para tu señalización?",
       "benefits": [
         {
-          "title": "Experiencia Normativa",
-          "text": "Te asesoramos para que tu señalética cumpla con los requerimientos legales de protección civil."
+          "title": "Según tus especificaciones",
+          "text": "Producimos tu señalética con las medidas, colores y diseño que nos indiques."
         },
         {
           "title": "Estética Corporativa",
@@ -147,7 +147,7 @@
     "badges": [
       "Impresión directa y rotulado",
       "Acrílico, PVC, Estireno y Alucobond",
-      "Cumplimiento de normas oficiales"
+      "Diseño según tus especificaciones"
     ],
     "card": null,
     "image": {
@@ -160,8 +160,8 @@
     "title": "Dudas sobre Rígidos y Señalética",
     "items": [
       {
-        "q": "¿Cumplen con los colores de protección civil?",
-        "a": "Sí, fabricamos señalética bajo las normas oficiales mexicanas (NOM) respetando los colores y dimensiones reglamentarias para seguridad."
+        "q": "¿Hacen señalética de protección civil?",
+        "a": "Imprimimos y cortamos las señales con los colores, medidas y diseño que nos indiques. No certificamos el cumplimiento normativo; confírmalo con tu responsable de protección civil."
       },
       {
         "q": "¿Cuál es el mejor material para oficinas?",
@@ -176,7 +176,7 @@
   "cta": {
     "eyebrow": "Cotización Rápida",
     "title": "¿Necesitas señalizar tus oficinas o almacén?",
-    "text": "Envíanos tu lista de necesidades o plano. Estamos listos para ayudarte a implementar un sistema de señalización profesional y reglamentario en la Ciudad de México.",
+    "text": "Envíanos tu lista de necesidades o plano. Estamos listos para ayudarte a implementar un sistema de señalización profesional en la Ciudad de México.",
     "primary": {
       "label": "WhatsApp Ventas",
       "href": "https://wa.me/525579398727?text=Hola,%20quiero%20cotizar%20un%20proyecto%20de%20se%C3%B1al%C3%A9tica"

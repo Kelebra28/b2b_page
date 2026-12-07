@@ -21,9 +21,9 @@ export const faqPage: {
   meta: {
     title: "Preguntas frecuentes | Corte láser, grabado e impresión en CDMX | Laser Inova",
     description:
-      "Resuelve tus dudas sobre cotizaciones, mayoreo, tiempos de entrega (2 días hábiles), trabajos urgentes, materiales, archivos y ubicación de Laser Inova en CDMX.",
+      "Resuelve tus dudas sobre cotizaciones, mayoreo, tiempos de entrega (2 a 3 días hábiles), trabajos urgentes, materiales, archivos y ubicación de Laser Inova en CDMX.",
     ogTitle: "Preguntas frecuentes | Laser Inova",
-    ogDescription: "Cotizaciones, mayoreo, entregas en 2 días hábiles, trabajos urgentes, materiales y horarios de Laser Inova.",
+    ogDescription: "Cotizaciones, mayoreo, entregas en 2 a 3 días hábiles, trabajos urgentes, materiales y horarios de Laser Inova.",
   },
   hero: {
     eyebrow: "Preguntas frecuentes",
@@ -32,7 +32,7 @@ export const faqPage: {
     primary: { label: "Preguntar por WhatsApp", href: wa("Hola,%20tengo%20una%20duda%20sobre%20un%20proyecto") },
     secondary: { label: "Ver servicios", href: "/#todos-los-servicios" },
     badges: [],
-    card: { title: "Entrega en 2 días hábiles", text: "También atendemos trabajos urgentes. Lunes a viernes de 9:00 a 19:00 y sábados de 11:00 a 17:00." },
+    card: { title: "Entrega en 2 a 3 días hábiles", text: "También atendemos trabajos urgentes. Lunes a viernes de 9:00 a 19:00 y sábados de 11:00 a 17:00." },
     image: null,
   },
   groups: [
@@ -60,7 +60,7 @@ export const faqPage: {
       items: [
         {
           q: "¿Cuánto tarda la entrega?",
-          a: "Nuestro tiempo de entrega estándar es de 2 días hábiles. Al cotizar te confirmamos la fecha exacta según el volumen, el material y la complejidad.",
+          a: "Nuestro tiempo de entrega estándar es de 2 a 3 días hábiles. Al cotizar te confirmamos la fecha exacta según el volumen, el material y la complejidad.",
         },
         {
           q: "¿Hacen trabajos urgentes?",

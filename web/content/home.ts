@@ -22,7 +22,7 @@ export const hero = {
   },
   secondary: { label: "Ver regalos personalizados", href: "/#boutique" },
   badges: [
-    { icon: "truck", label: "Entrega en 2 días hábiles" },
+    { icon: "truck", label: "Entrega en 2 a 3 días hábiles" },
     { icon: "factory", label: "Producción propia" },
     { icon: "invoice", label: "Facturación" },
   ] as { icon: IconName; label: string }[],
@@ -39,7 +39,7 @@ export const trust = {
     },
     {
       icon: "truck",
-      title: "Entregas Express",
+      title: "Entregas en 2 a 3 días hábiles",
       text: "Operación pensada para cumplir tiempos de entrega y fechas de evento.",
     },
     {
@@ -179,7 +179,7 @@ export const laserService = {
     href: wa("Hola,%20busco%20cotizar%20un%20proyecto%20de%20corte%20y%20grabado%20laser"),
   },
   secondary: { label: "Soluciones de Maquila", href: "/subpages/maquila_volumen.html" },
-  callouts: ["Corte en Acrílico y Madera", "Tolerancia de 0.1mm"],
+  callouts: ["Corte en Acrílico y Madera", "Tolerancia aprox. de 0.1 mm"],
 };
 
 export const liveEvents = {
@@ -284,7 +284,7 @@ export const capacity = {
   stats: [
     { icon: "boxes", value: "100+", label: "Piezas desde lotes cortos" },
     { icon: "factory", value: "10k+", label: "Capacidad en proyectos de volumen" },
-    { icon: "bolt", value: "24-48h", label: "En proyectos urgentes seleccionados" },
+    { icon: "bolt", value: "2-3", label: "Días hábiles de entrega estándar" },
     { icon: "briefcase", value: "B2B", label: "Atención a empresas, agencias y eventos" },
   ] as { icon: IconName; value: string; label: string }[],
 };

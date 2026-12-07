@@ -3,13 +3,13 @@
   "path": "/subpages/plotter_impresion.html",
   "meta": {
     "title": "Plotter e Impresión Gran Formato en CDMX | Laser Inova",
-    "description": "Plotter e impresión gran formato en CDMX: vinil, papel, tela banner y más, con impresión UV sobre rígidos. Para lonas, mira nuestra página de impresión de lonas.",
+    "description": "Plotter e impresión gran formato en CDMX: vinil, papel y más, con impresión UV sobre rígidos. Para lonas, mira nuestra página de impresión de lonas.",
     "keywords": "impresión cama plana UV, plotter e impresión CDMX, impresión en rígidos, impresión en acrílico, publicidad gran formato, impresión para eventos, impresión de lonas",
     "ogTitle": "Plotter e Impresión Gran Formato en CDMX | Laser Inova",
-    "ogDescription": "Plotter e impresión gran formato en CDMX: vinil, papel, tela banner y más, con impresión UV sobre rígidos. Para lonas, mira nuestra página de impresión de lonas.",
+    "ogDescription": "Plotter e impresión gran formato en CDMX: vinil, papel y más, con impresión UV sobre rígidos. Para lonas, mira nuestra página de impresión de lonas.",
     "ogImageAlt": "Plotter e impresión de lonas, vinil y materiales visuales por Laser Inova en CDMX",
     "twitterTitle": "Plotter e Impresión Gran Formato en CDMX | Laser Inova",
-    "twitterDescription": "Plotter e impresión gran formato en CDMX: vinil, papel, tela banner y más, con impresión UV sobre rígidos. Para lonas, mira nuestra página de impresión de lonas."
+    "twitterDescription": "Plotter e impresión gran formato en CDMX: vinil, papel y más, con impresión UV sobre rígidos. Para lonas, mira nuestra página de impresión de lonas."
   },
   "ld": {
     "name": "Plotter, Cama Plana UV e Impresión",
@@ -76,10 +76,6 @@
           "text": "Soporte para impresos visuales que requieren una presentación más limpia y cuidada."
         },
         {
-          "title": "Tela banner",
-          "text": "Material útil para fondos, branding de eventos, estructuras visuales y presencia en espacio físico."
-        },
-        {
           "title": "Rígidos (Cama Plana UV)",
           "text": "Impresión directa sobre plástico, acrílico, madera, vidrio y metal para señalética y exhibidores duraderos."
         }
@@ -134,7 +130,7 @@
       ],
       "features": [
         "Impresión para lonas, branding visual y materiales publicitarios",
-        "Vinil, papel sintético, papel recubierto y tela banner",
+        "Vinil, papel sintético y papel recubierto",
         "Ideal para eventos, retail, campañas, anuncios y activaciones",
         "Presencia visual para marcas, negocios y proyectos de gran formato"
       ],
@@ -155,7 +151,6 @@
             "Vinil",
             "Papel sintético",
             "Papel recubierto",
-            "Tela banner",
             "Soportes rígidos (Impresión Cama Plana UV sobre plástico, acrílico, MDF, vidrio y metal)"
           ]
         },
@@ -241,7 +236,7 @@
     "text": [
       "Soluciones de ",
       {
-        "strong": "impresión para lonas, vinil, papel sintético, tela banner y rígidos (cama plana UV)"
+        "strong": "impresión para lonas, vinil, papel sintético y rígidos (cama plana UV)"
       },
       " para eventos, branding, campañas, retail y proyectos de ",
       {
@@ -277,7 +272,7 @@
     "items": [
       {
         "q": "¿Esta línea solo sirve para lonas?",
-        "a": "No. También sirve para vinil, papel sintético, papel recubierto, tela banner y otros materiales visuales."
+        "a": "No. También sirve para vinil, papel sintético, papel recubierto y otros materiales visuales."
       },
       {
         "q": "¿Pueden imprimir materiales para branding de eventos?",
@@ -293,7 +288,7 @@
       },
       {
         "q": "¿Qué materiales manejan?",
-        "a": "Lona, vinil, papel sintético, papel recubierto, tela banner y otros soportes visuales según el proyecto."
+        "a": "Lona, vinil, papel sintético, papel recubierto y otros soportes visuales según el proyecto."
       },
       {
         "q": "¿Sirve para retail o punto de venta?",
