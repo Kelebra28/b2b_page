@@ -22,7 +22,7 @@ Los demás servicios se mantienen, pero no reciben trabajo nuevo hasta cubrir es
 
 ## Reglas de contenido (siempre)
 - No poner precios, plazos, mínimos, certificaciones ni tolerancias salvo que los confirme Laser Inova.
-- Solo afirmar capacidades confirmadas: pruebas previas, números de serie consecutivos, corte y grabado en la misma pieza, UV a color, **DTF UV en formato de hasta 90 × 30 cm**, ayuda con archivos (puede tener costo extra), atención en CDMX y zona metropolitana, y **envíos a todo el país cotizados por FedEx, DHL o Estafeta** (el costo del envío se cotiza aparte).
+- Solo afirmar capacidades confirmadas: pruebas previas, números de serie consecutivos, corte y grabado en la misma pieza, UV a color, **DTF UV en formato de hasta 90 × 30 cm**, **DTF textil** (confirmado 9 dic 2026: prenda entregada ya planchada, surtida por nosotros o del cliente, diseños de hasta 30 cm de ancho, en playeras de algodón/poliéster, gorras, bolsas de tela, sudaderas y uniformes; no se vende transfer suelto ni DTF por metro; uniformes: polos, camisas, chalecos y sudaderas con logo en pecho, espalda y manga, solo DTF, sin bordado; textil y uniformes desde 1 pieza, entrega habitual en 2 a 3 días hábiles), ayuda con archivos (puede tener costo extra), atención en CDMX y zona metropolitana, y **envíos a todo el país cotizados por FedEx, DHL o Estafeta** (el costo del envío se cotiza aparte).
 - Un solo `<h1>` por página, enlaces internos con texto descriptivo, imágenes con `alt` real, `npm run lint:tokens` antes de cada commit.
 
 ## Mes 1 (noviembre): publicar y reforzar lo que ya está en página 2

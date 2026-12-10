@@ -1,0 +1,265 @@
+{
+  "slug": "impresion_dtf_textil",
+  "path": "/subpages/impresion_dtf_textil.html",
+  "meta": {
+    "title": "DTF Textil en CDMX | Playeras, Gorras y Bolsas Personalizadas",
+    "description": "Playeras, gorras y bolsas de tela personalizadas con DTF textil en CDMX para eventos, campañas y merch de marca. Entregamos ya planchado; surtimos la prenda o usamos la tuya. Cotiza.",
+    "keywords": "DTF textil CDMX, playeras personalizadas CDMX, playeras para eventos, gorras personalizadas, gorras con logo, bolsas de tela personalizadas, tote bags con logo, merch de marca, estampado DTF",
+    "ogTitle": "DTF Textil en CDMX | Playeras, Gorras y Bolsas Personalizadas",
+    "ogDescription": "Playeras, gorras y bolsas de tela con tu diseño en DTF textil para eventos, campañas y merch. Entregamos ya planchado. Cotiza.",
+    "ogImageAlt": "Ilustración de una playera, una gorra y una bolsa de tela personalizadas con DTF textil",
+    "twitterTitle": "DTF Textil en CDMX | Playeras, Gorras y Bolsas Personalizadas",
+    "twitterDescription": "Playeras, gorras y bolsas de tela con tu diseño en DTF textil para eventos, campañas y merch. Entregamos ya planchado. Cotiza."
+  },
+  "ld": {
+    "name": "Personalización textil con DTF",
+    "serviceType": "Estampado DTF textil en playeras, gorras, bolsas de tela y sudaderas",
+    "description": "Personalización de playeras, gorras, bolsas de tela y sudaderas con DTF textil en CDMX. Entregamos la prenda ya planchada, con prenda surtida por nosotros o del cliente, en diseños de hasta 30 cm de ancho."
+  },
+  "hero": {
+    "eyebrow": "DTF textil · Playeras · Gorras · Bolsas",
+    "title": "Playeras, gorras y bolsas personalizadas con DTF textil en CDMX",
+    "text": [
+      "Ponemos tu logo o diseño en ",
+      {
+        "strong": "playeras, gorras, bolsas de tela y sudaderas"
+      },
+      " con DTF textil y te entregamos la ",
+      {
+        "strong": "prenda ya planchada"
+      },
+      ". Conseguimos la prenda lisa o trabajamos con la tuya."
+    ],
+    "primary": {
+      "label": "Cotizar DTF textil",
+      "href": "https://wa.me/525579398727?text=Hola,%20quiero%20cotizar%20playeras%20o%20prendas%20con%20DTF%20textil"
+    },
+    "secondary": {
+      "label": "Ver qué personalizamos",
+      "href": "#prendas"
+    },
+    "badges": [
+      "Desde 1 pieza",
+      "Entrega habitual en 2 a 3 días hábiles",
+      "Prenda entregada ya planchada",
+      "Diseños de hasta 30 cm de ancho"
+    ],
+    "card": {
+      "title": "Ideal para:",
+      "text": "Playeras para eventos, carreras y activaciones, gorras de staff, bolsas para congresos y merch de marca."
+    },
+    "image": {
+      "src": "/img/subpages/servicios/dtf-textil.webp",
+      "alt": "Ilustración de una playera, una gorra y una bolsa de tela personalizadas con DTF textil"
+    }
+  },
+  "sections": [
+    {
+      "theme": "light",
+      "id": "que-es",
+      "eyebrow": "Qué es",
+      "title": "DTF textil: tu logo en la prenda, a todo color",
+      "paragraphs": [
+        [
+          "El ",
+          {
+            "strong": "DTF textil"
+          },
+          " (direct to film) es un estampado que se imprime primero sobre una película y después se transfiere a la tela con calor. Así el diseño queda en la prenda a todo color, con detalles finos y degradados."
+        ],
+        [
+          "Nosotros hacemos todo el proceso: imprimimos el diseño, lo aplicamos con plancha y te entregamos la prenda lista para usar o repartir."
+        ],
+        [
+          "¿Dudas entre técnicas? Lee nuestra guía ",
+          {
+            "link": "DTF, bordado o serigrafía: qué conviene para uniformes",
+            "href": "/blog/dtf-bordado-serigrafia-uniformes.html"
+          },
+          "."
+        ]
+      ]
+    },
+    {
+      "theme": "alt",
+      "id": "prendas",
+      "eyebrow": "Qué personalizamos",
+      "title": "Playeras, gorras, bolsas y sudaderas",
+      "cards": [
+        {
+          "title": "Playeras",
+          "text": "De algodón, poliéster o mezcla, en colores claros y oscuros. Para equipos de trabajo, eventos, carreras y activaciones."
+        },
+        {
+          "title": "Gorras",
+          "text": "Tu logo al frente de la gorra, para staff, promocionales y merch de marca."
+        },
+        {
+          "title": "Bolsas de tela",
+          "text": "Tote bags y bolsas de tela con tu diseño, para congresos, kits y puntos de venta."
+        },
+        {
+          "title": "Sudaderas",
+          "text": "Sudaderas con tu diseño para equipos, eventos y merch. ¿Buscas uniformes para tu personal? Revisa uniformes empresariales."
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "id": "prenda",
+      "eyebrow": "Formato y prendas",
+      "title": "Con prenda nuestra o con la tuya",
+      "paragraphs": [
+        [
+          "Si no tienes las prendas, ",
+          {
+            "strong": "las conseguimos lisas"
+          },
+          " y las personalizamos. Si ya las tienes (por ejemplo, playeras que ya compraste), nos las traes y aplicamos el diseño."
+        ],
+        [
+          "Imprimimos diseños de ",
+          {
+            "strong": "hasta 30 cm de ancho"
+          },
+          ", suficiente para un pecho completo, la espalda de una playera o el frente de una gorra o bolsa. Puedes combinar varios diseños: logo al frente y otro en la espalda o la manga."
+        ]
+      ],
+      "features": [
+        "Prenda entregada ya planchada",
+        "Prenda surtida por nosotros o del cliente",
+        "Diseños de hasta 30 cm de ancho",
+        "Varios diseños en la misma prenda",
+        "Envíos a todo el país, cotizados por FedEx, DHL o Estafeta",
+        "Desde 1 pieza, sin mínimo",
+        "Entrega habitual en 2 a 3 días hábiles"
+      ],
+      "image": {
+        "src": "/img/subpages/servicios/dtf-textil.webp",
+        "alt": "Ilustración de una playera, una gorra y una bolsa de tela personalizadas con DTF textil"
+      }
+    },
+    {
+      "theme": "alt",
+      "id": "empresas",
+      "eyebrow": "Para empresas",
+      "title": "Eventos, merch y kits en un solo proveedor",
+      "paragraphs": [
+        [
+          "Las playeras y gorras casi siempre van junto con otros artículos. Puedes armar todo con nosotros: ",
+          {
+            "link": "kits de bienvenida",
+            "href": "/subpages/kits_bienvenida.html"
+          },
+          ", ",
+          {
+            "link": "promocionales grabados",
+            "href": "/subpages/promocionales_premium.html"
+          },
+          " y artículos de la ",
+          {
+            "link": "tienda de promocionales",
+            "href": "/tienda"
+          },
+          "."
+        ],
+        [
+          "Si lo que necesitas es vestir a tu personal con polos, camisas o chalecos, tenemos una página dedicada a ",
+          {
+            "link": "uniformes empresariales con logo",
+            "href": "/subpages/uniformes_empresariales.html"
+          },
+          "."
+        ],
+        [
+          "¿Buscas un sticker para pegar en termos, vidrio o acrílico? Eso es otro servicio: el ",
+          {
+            "link": "DTF UV para superficies",
+            "href": "/subpages/impresion_dtf_uv.html"
+          },
+          ". El DTF textil es solo para tela."
+        ]
+      ]
+    },
+    {
+      "theme": "dark",
+      "id": "preparar",
+      "eyebrow": "Cómo cotizar",
+      "title": "Qué necesitamos para cotizar tus prendas",
+      "paragraphs": [
+        [
+          "Para darte una propuesta, cuéntanos ",
+          {
+            "strong": "qué prenda, cuántas piezas, tallas y colores, y dónde va el diseño"
+          },
+          " (pecho, espalda, manga). Dinos también si las prendas las ponemos nosotros o nos las traes."
+        ],
+        [
+          "Si ya tienes el diseño, mándalo en archivo vectorial o en imagen de alta resolución. Si no está listo, podemos ayudarte a prepararlo; ese apoyo puede tener un costo extra."
+        ]
+      ],
+      "features": [
+        "Tipo de prenda, cantidad, tallas y colores",
+        "Ubicación y tamaño de cada diseño",
+        "Si surtimos la prenda o es tuya",
+        "Archivo vectorial o imagen en alta resolución",
+        "Dirección de envío, si no estás en CDMX"
+      ]
+    }
+  ],
+  "faqs": {
+    "eyebrow": "Preguntas frecuentes",
+    "title": "Dudas comunes sobre DTF textil",
+    "items": [
+      {
+        "q": "¿Qué es el DTF textil?",
+        "a": "Es un estampado que se imprime sobre una película y se transfiere a la tela con calor. Permite diseños a todo color, con detalles finos y degradados."
+      },
+      {
+        "q": "¿Me entregan la prenda ya estampada?",
+        "a": "Sí. Imprimimos el diseño, lo aplicamos con plancha y te entregamos la prenda lista."
+      },
+      {
+        "q": "¿Ustedes consiguen las playeras o tengo que llevarlas?",
+        "a": "Las dos opciones: podemos conseguir la prenda lisa o personalizar las prendas que tú nos traigas."
+      },
+      {
+        "q": "¿En qué prendas se puede aplicar?",
+        "a": "En playeras de algodón, poliéster o mezcla (claras y oscuras), gorras, bolsas de tela y sudaderas. Para polos, camisas y chalecos de uniforme, consulta nuestra página de uniformes empresariales."
+      },
+      {
+        "q": "¿Qué tamaño máximo tiene el diseño?",
+        "a": "Imprimimos diseños de hasta 30 cm de ancho. Puedes poner varios diseños en la misma prenda, por ejemplo al frente y en la espalda."
+      },
+      {
+        "q": "¿Cuál es la diferencia con el DTF UV?",
+        "a": "El DTF textil se aplica con calor sobre tela. El DTF UV es un sticker para superficies duras como vidrio, metal o acrílico."
+      },
+      {
+        "q": "¿Hay un mínimo de piezas?",
+        "a": "No. Hacemos desde 1 pieza hasta pedidos para todo tu equipo o evento."
+      },
+      {
+        "q": "¿Cuánto tardan en entregar?",
+        "a": "Normalmente de 2 a 3 días hábiles. En pedidos grandes te confirmamos el plazo al cotizar."
+      },
+      {
+        "q": "¿Hacen envíos a todo el país?",
+        "a": "Sí. Enviamos a todo el país y cotizamos el envío por FedEx, DHL o Estafeta; el costo del envío se cotiza aparte."
+      }
+    ]
+  },
+  "cta": {
+    "eyebrow": "Cotización",
+    "title": "¿Necesitas playeras, gorras o bolsas con tu diseño?",
+    "text": "Cuéntanos qué prendas, cuántas piezas y dónde va el diseño. Te respondemos con una propuesta.",
+    "primary": {
+      "label": "Hablar por WhatsApp",
+      "href": "https://wa.me/525579398727?text=Hola,%20necesito%20cotizar%20playeras%20o%20prendas%20con%20DTF%20textil"
+    },
+    "secondary": {
+      "label": "Solicitar cotización",
+      "href": "https://www.laserinova.com/index.html#contacto"
+    }
+  }
+}

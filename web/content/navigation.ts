@@ -42,6 +42,7 @@ export const serviceGroups: ServiceGroup[] = [
     links: [
       { label: "Impresión cama plana UV", href: "/subpages/impresion_cama_plana_uv.html" },
       { label: "DTF UV (stickers)", href: "/subpages/impresion_dtf_uv.html" },
+      { label: "DTF textil (playeras y gorras)", href: "/subpages/impresion_dtf_textil.html" },
       { label: "Plotter e impresión", href: "/subpages/plotter_impresion.html" },
       { label: "Lona gran formato", href: "/subpages/lona_gran_formato.html" },
       { label: "Vinil impreso y de corte", href: "/subpages/vinil_instalacion.html" },
@@ -62,6 +63,7 @@ export const serviceGroups: ServiceGroup[] = [
       { label: "Promocionales premium", href: "/subpages/promocionales_premium.html" },
       { label: "Regalos empresariales", href: "/subpages/regalos_empresariales.html" },
       { label: "Kits de bienvenida", href: "/subpages/kits_bienvenida.html" },
+      { label: "Uniformes con logo", href: "/subpages/uniformes_empresariales.html" },
     ],
   },
 ];

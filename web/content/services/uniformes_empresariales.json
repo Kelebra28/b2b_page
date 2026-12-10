@@ -1,0 +1,263 @@
+{
+  "slug": "uniformes_empresariales",
+  "path": "/subpages/uniformes_empresariales.html",
+  "meta": {
+    "title": "Uniformes Empresariales con Logo en CDMX | Polos y Camisas",
+    "description": "Uniformes empresariales con logo en CDMX: polos, camisas, chalecos y sudaderas personalizados con DTF en pecho, espalda y manga. Surtimos la prenda o usamos la tuya. Cotiza.",
+    "keywords": "uniformes empresariales CDMX, uniformes con logo, playeras tipo polo con logo, camisas con logo, chalecos con logo, sudaderas con logo, uniformes para empresas, uniformes personalizados, uniformes de trabajo con logo",
+    "ogTitle": "Uniformes Empresariales con Logo en CDMX | Polos y Camisas",
+    "ogDescription": "Polos, camisas, chalecos y sudaderas con el logo de tu empresa en pecho, espalda y manga. Surtimos la prenda o usamos la tuya. Cotiza.",
+    "ogImageAlt": "Ilustración de una polo, una camisa, un chaleco y una sudadera con logotipo en pecho, manga y espalda",
+    "twitterTitle": "Uniformes Empresariales con Logo en CDMX | Polos y Camisas",
+    "twitterDescription": "Polos, camisas, chalecos y sudaderas con el logo de tu empresa en pecho, espalda y manga. Surtimos la prenda o usamos la tuya. Cotiza."
+  },
+  "ld": {
+    "name": "Uniformes empresariales con logo",
+    "serviceType": "Personalización de uniformes empresariales con DTF textil: polos, camisas, chalecos y sudaderas",
+    "description": "Uniformes empresariales con logo en CDMX: polos, camisas, chalecos y sudaderas personalizados con DTF textil en pecho, espalda y manga. Prenda surtida por Laser Inova o del cliente, entregada ya planchada."
+  },
+  "hero": {
+    "eyebrow": "Uniformes · Polos · Camisas · Chalecos · Sudaderas",
+    "title": "Uniformes empresariales con logo en CDMX",
+    "text": [
+      "Vestimos a tu equipo con ",
+      {
+        "strong": "polos, camisas, chalecos y sudaderas"
+      },
+      " con el logo de tu empresa en ",
+      {
+        "strong": "pecho, espalda y manga"
+      },
+      ". Surtimos las prendas o personalizamos las que ya tienes."
+    ],
+    "primary": {
+      "label": "Cotizar uniformes",
+      "href": "https://wa.me/525579398727?text=Hola,%20quiero%20cotizar%20uniformes%20con%20logo"
+    },
+    "secondary": {
+      "label": "Ver prendas",
+      "href": "#prendas"
+    },
+    "badges": [
+      "Desde 1 pieza",
+      "Entrega habitual en 2 a 3 días hábiles",
+      "Polos, camisas, chalecos y sudaderas",
+      "Logo en pecho, espalda y manga"
+    ],
+    "card": {
+      "title": "Ideal para:",
+      "text": "Empresas que necesitan uniformar a su personal: atención a clientes, staff de eventos, equipos de campo, oficinas y restaurantes."
+    },
+    "image": {
+      "src": "/img/subpages/servicios/uniformes.webp",
+      "alt": "Ilustración de una polo, una camisa, un chaleco y una sudadera con logotipo en pecho, manga y espalda"
+    }
+  },
+  "sections": [
+    {
+      "theme": "light",
+      "id": "prendas",
+      "eyebrow": "Prendas",
+      "title": "Qué uniformes personalizamos",
+      "cards": [
+        {
+          "title": "Playeras tipo polo",
+          "text": "El uniforme más pedido para atención a clientes, ventas, piso de tienda y staff. Logo en el pecho y, si quieres, en la espalda o la manga."
+        },
+        {
+          "title": "Camisas",
+          "text": "Para oficinas, recepción y equipos que necesitan una imagen más formal, con el logo de la empresa en el pecho o la manga."
+        },
+        {
+          "title": "Chalecos",
+          "text": "Para equipos de campo, supervisores, logística y eventos. El logo al frente y el nombre de la empresa en la espalda."
+        },
+        {
+          "title": "Sudaderas",
+          "text": "Para temporada de frío, equipos internos y eventos, con logo al frente y diseño grande en la espalda."
+        }
+      ]
+    },
+    {
+      "theme": "alt",
+      "id": "ubicaciones",
+      "eyebrow": "Dónde va el logo",
+      "title": "Logo en pecho, espalda y manga",
+      "paragraphs": [
+        [
+          "Puedes poner el logo en una o varias partes de la prenda: ",
+          {
+            "strong": "pecho, espalda y manga"
+          },
+          ". Lo más común es el logo chico en el pecho y el nombre de la empresa o el área en la espalda."
+        ],
+        [
+          "Personalizamos con ",
+          {
+            "link": "DTF textil",
+            "href": "/subpages/impresion_dtf_textil.html"
+          },
+          ": el diseño se imprime a todo color y se aplica con calor, así que respeta los colores y los detalles finos de tu logotipo. Diseños de hasta 30 cm de ancho."
+        ],
+        [
+          "¿Dudas entre técnicas? Lee nuestra guía ",
+          {
+            "link": "DTF, bordado o serigrafía: qué conviene para uniformes",
+            "href": "/blog/dtf-bordado-serigrafia-uniformes.html"
+          },
+          "."
+        ]
+      ],
+      "features": [
+        "Pecho: logo de la empresa",
+        "Espalda: nombre de la empresa, área o leyenda",
+        "Manga: logo secundario o bandera",
+        "Logo a todo color, con detalles finos",
+        "Diseños de hasta 30 cm de ancho",
+        "Desde 1 pieza, sin mínimo",
+        "Entrega habitual en 2 a 3 días hábiles"
+      ],
+      "image": {
+        "src": "/img/subpages/servicios/uniformes.webp",
+        "alt": "Ilustración de una polo, una camisa, un chaleco y una sudadera con logotipo en pecho, manga y espalda"
+      }
+    },
+    {
+      "theme": "light",
+      "id": "como-trabajamos",
+      "eyebrow": "Cómo trabajamos",
+      "title": "Con prenda nuestra o con la tuya",
+      "benefits": [
+        {
+          "title": "Surtimos la prenda",
+          "text": "Si no tienes proveedor de uniformes, conseguimos las polos, camisas, chalecos o sudaderas lisas en las tallas y colores que necesites."
+        },
+        {
+          "title": "Personalizamos la tuya",
+          "text": "Si ya tienes uniformes de tu proveedor, nos los traes y aplicamos el logo en las ubicaciones que elijas."
+        },
+        {
+          "title": "Entrega lista para repartir",
+          "text": "Te entregamos las prendas ya planchadas, listas para entregar a tu equipo."
+        },
+        {
+          "title": "Desde 1 pieza",
+          "text": "Sin mínimo de piezas: igual uniformamos a una persona que a todo tu equipo. Normalmente entregamos en 2 a 3 días hábiles."
+        },
+        {
+          "title": "Reposiciones con el mismo diseño",
+          "text": "Cuando entra personal nuevo o necesitas reponer piezas, guardamos tu diseño para repetir el uniforme igual."
+        }
+      ]
+    },
+    {
+      "theme": "alt",
+      "id": "empresas",
+      "eyebrow": "Para empresas",
+      "title": "Uniformes y artículos de marca en un solo proveedor",
+      "paragraphs": [
+        [
+          "Si además del uniforme necesitas recibir al personal nuevo con un kit, lo armamos contigo: revisa nuestros ",
+          {
+            "link": "kits de bienvenida",
+            "href": "/subpages/kits_bienvenida.html"
+          },
+          " con termos, libretas y gafetes, o los ",
+          {
+            "link": "regalos empresariales",
+            "href": "/subpages/regalos_empresariales.html"
+          },
+          "."
+        ],
+        [
+          "¿Lo que buscas son playeras, gorras o bolsas para un evento o una campaña? Revisa la página de ",
+          {
+            "link": "playeras y gorras personalizadas con DTF textil",
+            "href": "/subpages/impresion_dtf_textil.html"
+          },
+          "."
+        ]
+      ]
+    },
+    {
+      "theme": "dark",
+      "id": "preparar",
+      "eyebrow": "Cómo cotizar",
+      "title": "Qué necesitamos para cotizar tus uniformes",
+      "paragraphs": [
+        [
+          "Para darte una propuesta, cuéntanos ",
+          {
+            "strong": "qué prendas, cuántas piezas por talla y color, y en qué partes va el logo"
+          },
+          ". Dinos también si las prendas las surtimos nosotros o nos las traes."
+        ],
+        [
+          "Manda tu logotipo en archivo vectorial o en imagen de alta resolución. Si no lo tienes listo, podemos ayudarte a prepararlo; ese apoyo puede tener un costo extra."
+        ]
+      ],
+      "features": [
+        "Tipo de prenda: polo, camisa, chaleco o sudadera",
+        "Cantidad por talla y color",
+        "Ubicaciones del logo: pecho, espalda, manga",
+        "Si surtimos la prenda o es tuya",
+        "Logotipo en vectorial o alta resolución"
+      ]
+    }
+  ],
+  "faqs": {
+    "eyebrow": "Preguntas frecuentes",
+    "title": "Dudas comunes sobre uniformes con logo",
+    "items": [
+      {
+        "q": "¿Qué uniformes personalizan?",
+        "a": "Playeras tipo polo, camisas, chalecos y sudaderas con el logo de tu empresa."
+      },
+      {
+        "q": "¿Ustedes consiguen los uniformes?",
+        "a": "Sí. Podemos surtir las prendas lisas en las tallas y colores que necesites, o personalizar los uniformes que ya tienes."
+      },
+      {
+        "q": "¿En qué partes de la prenda puede ir el logo?",
+        "a": "En el pecho, la espalda y la manga. Puedes elegir una sola ubicación o combinar varias en la misma prenda."
+      },
+      {
+        "q": "¿Con qué técnica personalizan los uniformes?",
+        "a": "Con DTF textil: el diseño se imprime a todo color y se aplica con calor sobre la prenda. No hacemos bordado."
+      },
+      {
+        "q": "¿Qué tamaño puede tener el logo?",
+        "a": "Imprimimos diseños de hasta 30 cm de ancho, suficiente para un logo en el pecho o un diseño grande en la espalda."
+      },
+      {
+        "q": "¿Pueden repetir el mismo uniforme más adelante?",
+        "a": "Sí. Guardamos tu diseño para que las reposiciones salgan igual cuando entra personal nuevo o necesitas más piezas."
+      },
+      {
+        "q": "¿Hay un mínimo de piezas?",
+        "a": "No. Hacemos desde 1 pieza hasta pedidos para todo tu equipo o evento."
+      },
+      {
+        "q": "¿Cuánto tardan en entregar?",
+        "a": "Normalmente de 2 a 3 días hábiles. En pedidos grandes te confirmamos el plazo al cotizar."
+      },
+      {
+        "q": "¿Hacen envíos a todo el país?",
+        "a": "Sí. Enviamos a todo el país y cotizamos el envío por FedEx, DHL o Estafeta; el costo del envío se cotiza aparte."
+      }
+    ]
+  },
+  "cta": {
+    "eyebrow": "Cotización",
+    "title": "¿Necesitas uniformes con el logo de tu empresa?",
+    "text": "Cuéntanos qué prendas, cuántas piezas por talla y dónde va el logo. Te respondemos con una propuesta.",
+    "primary": {
+      "label": "Hablar por WhatsApp",
+      "href": "https://wa.me/525579398727?text=Hola,%20necesito%20cotizar%20uniformes%20con%20logo"
+    },
+    "secondary": {
+      "label": "Solicitar cotización",
+      "href": "https://www.laserinova.com/index.html#contacto"
+    }
+  }
+}

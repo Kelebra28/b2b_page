@@ -92,6 +92,19 @@
   },
   "posts": [
     {
+      "slug": "dtf-bordado-serigrafia-uniformes",
+      "title": "DTF, bordado o serigrafía para uniformes",
+      "excerpt": "Comparamos las tres técnicas para poner tu logo en polos, camisas y chalecos: colores, acabado, cantidades y cuál conviene en cada caso.",
+      "date": "2026-12-09",
+      "dateLabel": "9 de diciembre de 2026",
+      "badge": "Uniformes",
+      "image": {
+        "src": "/img/blog/dtf-bordado-serigrafia-uniformes.webp",
+        "alt": "Ilustración de las tres técnicas: parche bordado con carrete de hilo, marco de serigrafía con rasero y película DTF a todo color con plancha"
+      },
+      "linkLabel": "Leer artículo completo"
+    },
+    {
       "slug": "impresion-campanas-publicitarias-agencias",
       "title": "Producción Impresa para Campañas Publicitarias",
       "excerpt": "Descubre cómo una sólida estrategia de impresión B2B maximiza el impacto visual y garantiza la consistencia de marca para agencias.",

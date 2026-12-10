@@ -4,6 +4,7 @@ import { fixHref, fixLink } from "@/content/services";
 import type { RichText } from "@/content/home";
 import { site, siteUrl } from "@/content/site";
 import blogIndexRaw from "./index.json";
+import dtf_bordado_serigrafia_uniformes from "./dtf-bordado-serigrafia-uniformes.json";
 import grabado_en_vivo_activaciones from "./grabado-en-vivo-activaciones.json";
 import grabado_madera_eventos from "./grabado-madera-eventos.json";
 import grabado_metal_volumen from "./grabado-metal-volumen.json";
@@ -92,7 +93,7 @@ const fix = (p: BlogPost): BlogPost => ({
   cta: p.cta ? { ...p.cta, primary: fixLink(p.cta.primary), secondary: fixLink(p.cta.secondary) } : undefined,
 });
 
-const raw = { "grabado-en-vivo-activaciones": grabado_en_vivo_activaciones, "grabado-madera-eventos": grabado_madera_eventos, "grabado-metal-volumen": grabado_metal_volumen, "impresion-campanas-publicitarias-agencias": impresion_campanas_publicitarias_agencias, "impresion-lona-gran-formato": impresion_lona_gran_formato, "impresion-publicidad": impresion_publicidad, "impresion-vehicular": impresion_vehicular, "vinil-impreso-decorativo-comercial": vinil_impreso_decorativo_comercial } as unknown as Record<string, BlogPost>;
+const raw = { "dtf-bordado-serigrafia-uniformes": dtf_bordado_serigrafia_uniformes, "grabado-en-vivo-activaciones": grabado_en_vivo_activaciones, "grabado-madera-eventos": grabado_madera_eventos, "grabado-metal-volumen": grabado_metal_volumen, "impresion-campanas-publicitarias-agencias": impresion_campanas_publicitarias_agencias, "impresion-lona-gran-formato": impresion_lona_gran_formato, "impresion-publicidad": impresion_publicidad, "impresion-vehicular": impresion_vehicular, "vinil-impreso-decorativo-comercial": vinil_impreso_decorativo_comercial } as unknown as Record<string, BlogPost>;
 
 export const posts: Record<string, BlogPost> = Object.fromEntries(Object.entries(raw).map(([k, v]) => [k, fix(v)]));
 export const postSlugs = Object.keys(posts);

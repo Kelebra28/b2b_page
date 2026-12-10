@@ -24,6 +24,8 @@ export const llmsHead = `# Laser Inova
 - [Grabado en cuero y plástico](https://www.laserinova.com/subpages/grabado_cuero_plastico.html): libretas, agendas, gafetes y marroquinería.
 - [Grabado en espejos](https://www.laserinova.com/subpages/grabado_espejos.html): bodas, aniversarios, branding y regalos.
 - [Impresión cama plana UV](https://www.laserinova.com/subpages/impresion_cama_plana_uv.html): impresión directa sobre rígidos como acrílico, plástico, madera y metal.
+- [Impresión DTF UV](https://www.laserinova.com/subpages/impresion_dtf_uv.html): stickers transferibles de hasta 90 × 30 cm para superficies planas o con poco relieve.
+- [DTF textil](https://www.laserinova.com/subpages/impresion_dtf_textil.html): playeras, gorras, bolsas de tela y sudaderas personalizadas para eventos, campañas y merch, entregadas ya planchadas; prenda surtida o del cliente; diseños de hasta 30 cm de ancho; desde 1 pieza; entrega habitual en 2 a 3 días hábiles.
 - [Plotter, cama plana UV e impresión](https://www.laserinova.com/subpages/plotter_impresion.html): lonas, vinil y rígidos.
 - [Impresión en lona gran formato](https://www.laserinova.com/subpages/lona_gran_formato.html): lonas para fachadas, eventos y publicidad exterior.
 - [Vinil impreso y vinil de corte](https://www.laserinova.com/subpages/vinil_instalacion.html): vinil decorativo y microperforado; sin instalación.
@@ -37,11 +39,13 @@ export const llmsHead = `# Laser Inova
 - [Producción para agencias](https://www.laserinova.com/subpages/produccion_agencias.html): campañas, activaciones, eventos y personalización en vivo.
 - [Regalos empresariales](https://www.laserinova.com/subpages/regalos_empresariales.html): kits premium en cuero, madera, vidrio y metal.
 - [Promocionales premium](https://www.laserinova.com/subpages/promocionales_premium.html): grabado de precisión para regalos ejecutivos.
+- [Uniformes empresariales con logo](https://www.laserinova.com/subpages/uniformes_empresariales.html): polos, camisas, chalecos y sudaderas con logo en pecho, espalda y manga, personalizados con DTF textil (sin bordado); prenda surtida o del cliente; desde 1 pieza; entrega habitual en 2 a 3 días hábiles.
 - [Kits de bienvenida](https://www.laserinova.com/subpages/kits_bienvenida.html): onboarding corporativo con termos, plumas, folders y placas.
 
 ## Blog
 
 - [Blog de Laser Inova](https://www.laserinova.com/blog): guías sobre corte láser, grabado, impresión y promocionales.
+- [DTF, bordado o serigrafía para uniformes](https://www.laserinova.com/blog/dtf-bordado-serigrafia-uniformes.html)
 - [Impresión en lona gran formato](https://www.laserinova.com/blog/impresion-lona-gran-formato.html)
 - [Impresión para campañas publicitarias de agencias](https://www.laserinova.com/blog/impresion-campanas-publicitarias-agencias.html)
 - [Impresión para publicidad B2B](https://www.laserinova.com/blog/impresion-publicidad.html)
