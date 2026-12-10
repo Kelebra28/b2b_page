@@ -1,6 +1,6 @@
 export type IconName =
   | "phone" | "mail" | "pin" | "factory" | "truck" | "tag"
-  | "whatsapp" | "building" | "invoice" | "boxes" | "arrow" | "printer" | "sign" | "medal" | "gift" | "check" | "display" | "gem" | "bolt" | "briefcase" | "layers" | "window" | "eye" | "clock";
+  | "whatsapp" | "building" | "invoice" | "boxes" | "arrow" | "printer" | "sign" | "medal" | "gift" | "check" | "display" | "gem" | "bolt" | "briefcase" | "layers" | "window" | "eye" | "clock" | "shirt";
 
 const paths: Record<IconName, string[]> = {
   phone: ["M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"],
@@ -26,6 +26,7 @@ const paths: Record<IconName, string[]> = {
   sign: ["M12 22V3", "M4 6h13l3 3-3 3H4z", "M20 14H7l-3 3 3 3h13z"],
   medal: ["M12 15a6 6 0 1 0 0-12 6 6 0 0 0 0 12z", "M8.2 13.9L7 23l5-3 5 3-1.2-9.1"],
   clock: ["M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20z", "M12 6v6l4 2"],
+  shirt: ["M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"],
   gift: ["M20 12v10H4V12", "M2 7h20v5H2z", "M12 22V7", "M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z", "M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"],
 };
 

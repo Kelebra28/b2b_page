@@ -3,8 +3,8 @@
   "path": "/subpages/impresion_dtf_textil.html",
   "meta": {
     "title": "DTF Textil en CDMX | Playeras, Gorras y Bolsas Personalizadas",
-    "description": "Playeras, gorras y bolsas de tela personalizadas con DTF textil en CDMX para eventos, campañas y merch de marca. Entregamos ya planchado; surtimos la prenda o usamos la tuya. Cotiza.",
-    "keywords": "DTF textil CDMX, playeras personalizadas CDMX, playeras para eventos, gorras personalizadas, gorras con logo, bolsas de tela personalizadas, tote bags con logo, merch de marca, estampado DTF",
+    "description": "Playeras, gorras y bolsas personalizadas con DTF textil para eventos, staff y merch de empresa. Taller en Azcapotzalco, CDMX; entregamos ya planchado. Cotiza.",
+    "keywords": "DTF textil CDMX, playeras personalizadas CDMX, playeras para eventos, gorras personalizadas, gorras con logo, bolsas de tela personalizadas, tote bags con logo, merch de marca, estampado DTF, DTF textil Azcapotzalco, playeras personalizadas Azcapotzalco, playeras para empresas, playeras para staff, playeras para carreras",
     "ogTitle": "DTF Textil en CDMX | Playeras, Gorras y Bolsas Personalizadas",
     "ogDescription": "Playeras, gorras y bolsas de tela con tu diseño en DTF textil para eventos, campañas y merch. Entregamos ya planchado. Cotiza.",
     "ogImageAlt": "Ilustración de una playera, una gorra y una bolsa de tela personalizadas con DTF textil",
@@ -148,8 +148,15 @@
       "theme": "alt",
       "id": "empresas",
       "eyebrow": "Para empresas",
-      "title": "Eventos, merch y kits en un solo proveedor",
+      "title": "Playeras para eventos, staff y merch de empresa",
       "paragraphs": [
+        [
+          "Trabajamos sobre todo para ",
+          {
+            "strong": "empresas, agencias y organizadores de eventos"
+          },
+          ": playeras iguales para todo un equipo, con el mismo logo y en las tallas que necesites."
+        ],
         [
           "Las playeras y gorras casi siempre van junto con otros artículos. Puedes armar todo con nosotros: ",
           {
@@ -183,6 +190,42 @@
             "href": "/subpages/impresion_dtf_uv.html"
           },
           ". El DTF textil es solo para tela."
+        ]
+      ],
+      "cards": [
+        {
+          "title": "Playeras para eventos y carreras",
+          "text": "Playeras para congresos, carreras, torneos y convenciones, con el logo del evento y de los patrocinadores."
+        },
+        {
+          "title": "Playeras y gorras para staff",
+          "text": "Para el personal de activaciones, ferias y puntos de venta, que debe verse igual y fácil de identificar."
+        },
+        {
+          "title": "Merch de marca",
+          "text": "Playeras, sudaderas y bolsas de tela con tu marca para regalar a clientes, vender o repartir en lanzamientos."
+        },
+        {
+          "title": "Campañas y kits",
+          "text": "Prendas que van dentro de kits de bienvenida o de campañas internas, junto con otros promocionales."
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "id": "azcapotzalco",
+      "eyebrow": "Dónde estamos",
+      "title": "Taller de DTF textil en Azcapotzalco, CDMX",
+      "paragraphs": [
+        [
+          "Nuestro taller está en ",
+          {
+            "strong": "Azcapotzalco, al norte de la Ciudad de México"
+          },
+          " (Cuichapa 223, C.P. 02480). Si tu empresa está en Azcapotzalco o cerca, como Vallejo, Naucalpan o Tlalnepantla, te queda a la mano."
+        ],
+        [
+          "Puedes traer tus prendas al taller para que las personalicemos. Hacemos entregas locales en CDMX y enviamos a todo el país."
         ]
       ]
     },
@@ -247,6 +290,10 @@
       {
         "q": "¿Cuánto tardan en entregar?",
         "a": "Normalmente de 2 a 3 días hábiles. En pedidos grandes te confirmamos el plazo al cotizar."
+      },
+      {
+        "q": "¿Dónde está su taller?",
+        "a": "En Azcapotzalco, CDMX (Cuichapa 223, C.P. 02480). Puedes traer tus prendas al taller; también hacemos entregas locales en CDMX y envíos a todo el país."
       },
       {
         "q": "¿Hacen envíos a todo el país?",

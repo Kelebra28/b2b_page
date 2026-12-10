@@ -256,6 +256,24 @@ export const solutions = {
       text: "Soluciones boutique para fechas especiales, branding fino y regalos de alto valor percibido.",
       link: { label: "Ver regalos empresariales", href: "/subpages/regalos_empresariales.html" },
     },
+    {
+      icon: "shirt",
+      title: "Playeras para eventos y staff",
+      text: "Playeras, gorras y bolsas de tela con tu logo en DTF textil, para eventos, activaciones y merch de marca. Desde 1 pieza.",
+      link: { label: "Ver DTF textil", href: "/subpages/impresion_dtf_textil.html" },
+    },
+    {
+      icon: "briefcase",
+      title: "Uniformes con logo",
+      text: "Polos, camisas, chalecos y sudaderas para tu personal, con el logo de tu empresa.",
+      link: { label: "Ver uniformes empresariales", href: "/subpages/uniformes_empresariales.html" },
+    },
+    {
+      icon: "tag",
+      title: "Stickers DTF UV",
+      text: "Tu logo como sticker a todo color para superficies planas o con poco relieve, como vidrio, acrílico y empaques.",
+      link: { label: "Ver DTF UV", href: "/subpages/impresion_dtf_uv.html" },
+    },
   ] as {
     icon: IconName;
     title: string;
