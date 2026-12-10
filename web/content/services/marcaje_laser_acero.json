@@ -9,7 +9,12 @@
     "ogDescription": "Marcaje láser en acero inoxidable en CDMX: DataMatrix, códigos QR y de barras, números de serie y logotipos permanentes. Piezas, placas y lotes. Cotiza.",
     "ogImageAlt": "Marcaje láser de código y número de serie en acero inoxidable por Laser Inova en CDMX",
     "twitterTitle": "Marcaje Láser en Acero Inoxidable CDMX | DataMatrix y QR",
-    "twitterDescription": "Marcaje láser en acero inoxidable en CDMX: DataMatrix, códigos QR y de barras, números de serie y logotipos permanentes. Piezas, placas y lotes. Cotiza."
+    "twitterDescription": "Marcaje láser en acero inoxidable en CDMX: DataMatrix, códigos QR y de barras, números de serie y logotipos permanentes. Piezas, placas y lotes. Cotiza.",
+    "ogImage": {
+      "src": "/img/subpages/servicios/marcaje-placa-grabada.webp",
+      "width": 960,
+      "height": 768
+    }
   },
   "ld": {
     "name": "Marcaje láser en acero inoxidable",

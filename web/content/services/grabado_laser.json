@@ -9,7 +9,12 @@
     "ogDescription": "Taller de grabado láser en CDMX: metal, madera, espejos, cuero y plástico. Piezas personalizadas, regalos y branding, por pieza o volumen. Cotiza.",
     "ogImageAlt": "Grabado láser y personalización en distintos materiales por Laser Inova en CDMX",
     "twitterTitle": "Grabado Láser en CDMX | Metal, Madera y Más | Laser Inova",
-    "twitterDescription": "Taller de grabado láser en CDMX: metal, madera, espejos, cuero y plástico. Piezas personalizadas, regalos y branding, por pieza o volumen. Cotiza."
+    "twitterDescription": "Taller de grabado láser en CDMX: metal, madera, espejos, cuero y plástico. Piezas personalizadas, regalos y branding, por pieza o volumen. Cotiza.",
+    "ogImage": {
+      "src": "/img/subpages/servicios/A2571_lrg.jpg",
+      "width": 700,
+      "height": 560
+    }
   },
   "ld": {
     "name": "Grabado láser",

@@ -9,7 +9,12 @@
     "ogDescription": "Grabado láser en vidrio en CDMX: copas, vasos, botellas, vidrio plano y espejos con tu logotipo o nombre. Por pieza o por lote. Envíos a todo el país.",
     "ogImageAlt": "Ilustración de copa, vaso, botella y espejo de vidrio siendo grabados con láser",
     "twitterTitle": "Grabado Láser en Vidrio en CDMX | Copas, Vasos y Botellas",
-    "twitterDescription": "Grabado láser en vidrio en CDMX: copas, vasos, botellas, vidrio plano y espejos con tu logotipo o nombre. Por pieza o por lote. Envíos a todo el país."
+    "twitterDescription": "Grabado láser en vidrio en CDMX: copas, vasos, botellas, vidrio plano y espejos con tu logotipo o nombre. Por pieza o por lote. Envíos a todo el país.",
+    "ogImage": {
+      "src": "/img/subpages/servicios/grabado-vidrio.webp",
+      "width": 1600,
+      "height": 900
+    }
   },
   "ld": {
     "name": "Grabado láser en vidrio",

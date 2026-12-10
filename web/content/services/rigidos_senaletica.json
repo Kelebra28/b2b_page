@@ -9,7 +9,12 @@
     "ogDescription": "Señalética profesional y soluciones de impresión en materiales rígidos para industria y oficinas.",
     "ogImageAlt": "",
     "twitterTitle": "",
-    "twitterDescription": ""
+    "twitterDescription": "",
+    "ogImage": {
+      "src": "/img/subpages/senaletica_oficinas/senalitica1.jpg",
+      "width": 1536,
+      "height": 1024
+    }
   },
   "ld": {
     "name": "Rígidos y Señalética Industrial",

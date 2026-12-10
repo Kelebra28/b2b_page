@@ -7,17 +7,24 @@ import { ServiceHero } from "@/components/organisms/ServiceHero";
 import { ServiceSection } from "@/components/organisms/ServiceSection";
 import { ServiceStoreLinks } from "@/components/organisms/ServiceStoreLinks";
 import type { Service } from "@/content/services";
-import { faqLd, localBusinessLd, siteUrl } from "@/content/site";
+import { areaServed, businessRef, faqLd, localBusinessLd, siteUrl } from "@/content/site";
 
 /** Template: estructura de una página de servicio. Recibe todo por props. */
 export function ServicePage({ service }: { service: Service }) {
+  const url = `${siteUrl}${service.path}`;
+  const image = service.hero.image ? `${siteUrl}${service.hero.image.src}` : undefined;
   const ld = {
     "@context": "https://schema.org",
     "@graph": [
       localBusinessLd,
-      ...(service.ld
-        ? [{ "@type": "Service", ...service.ld, url: `${siteUrl}${service.path}`, provider: { "@type": "LocalBusiness", name: "Laser Inova" }, areaServed: { "@type": "City", name: "Ciudad de México" } }]
-        : []),
+      ...(service.ld ? [{ "@type": "Service", ...service.ld, url, ...(image && { image }), provider: businessRef, areaServed }] : []),
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Inicio", item: siteUrl },
+          { "@type": "ListItem", position: 2, name: service.ld?.name ?? service.hero.title, item: url },
+        ],
+      },
     ],
   };
   return (

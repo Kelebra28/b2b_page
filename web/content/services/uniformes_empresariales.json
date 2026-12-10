@@ -9,7 +9,12 @@
     "ogDescription": "Polos, camisas, chalecos y sudaderas con el logo de tu empresa en pecho, espalda y manga. Surtimos la prenda o usamos la tuya. Cotiza.",
     "ogImageAlt": "Ilustración de una polo, una camisa, un chaleco y una sudadera con logotipo en pecho, manga y espalda",
     "twitterTitle": "Uniformes Empresariales con Logo en CDMX | Polos y Camisas",
-    "twitterDescription": "Polos, camisas, chalecos y sudaderas con el logo de tu empresa en pecho, espalda y manga. Surtimos la prenda o usamos la tuya. Cotiza."
+    "twitterDescription": "Polos, camisas, chalecos y sudaderas con el logo de tu empresa en pecho, espalda y manga. Surtimos la prenda o usamos la tuya. Cotiza.",
+    "ogImage": {
+      "src": "/img/subpages/servicios/uniformes.webp",
+      "width": 1600,
+      "height": 900
+    }
   },
   "ld": {
     "name": "Uniformes empresariales con logo",

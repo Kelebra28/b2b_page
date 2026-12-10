@@ -9,7 +9,12 @@
     "ogDescription": "Grabado de precisión en metal, cuero y vidrio para artículos corporativos de alto impacto.",
     "ogImageAlt": "Promocionales premium y grabado en metal por Laser Inova en CDMX",
     "twitterTitle": "Promocionales Premium en CDMX | Laser Inova",
-    "twitterDescription": "Grabado en metal y personalización para termos, botellas, placas y artículos corporativos de alto impacto."
+    "twitterDescription": "Grabado en metal y personalización para termos, botellas, placas y artículos corporativos de alto impacto.",
+    "ogImage": {
+      "src": "/img/subpages/promocionales_premiun/A3045_lrg.jpg",
+      "width": 700,
+      "height": 560
+    }
   },
   "ld": {
     "name": "Promocionales premium",

@@ -9,7 +9,12 @@
     "ogDescription": "Placas en acrílico, nombres de sala, señalización interior y branding para oficinas con acabados profesionales.",
     "ogImageAlt": "Señalética para oficinas y placas en acrílico por Laser Inova en CDMX",
     "twitterTitle": "Señalética para Oficinas en CDMX | Laser Inova",
-    "twitterDescription": "Placas en acrílico, nombres de sala, señalización interior y branding para oficinas con acabados profesionales."
+    "twitterDescription": "Placas en acrílico, nombres de sala, señalización interior y branding para oficinas con acabados profesionales.",
+    "ogImage": {
+      "src": "/img/subpages/senaletica_oficinas/senalitica1.jpg",
+      "width": 1536,
+      "height": 1024
+    }
   },
   "ld": {
     "name": "Señalética para oficinas",

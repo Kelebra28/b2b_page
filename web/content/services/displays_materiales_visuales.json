@@ -9,7 +9,12 @@
     "ogDescription": "Piezas en MDF y acrílico para retail, exhibición, material POP y proyectos especiales.",
     "ogImageAlt": "Displays y materiales visuales en MDF y acrílico por Laser Inova en CDMX",
     "twitterTitle": "Displays y Materiales Visuales en CDMX | Laser Inova",
-    "twitterDescription": "Piezas en MDF y acrílico para retail, exhibición, material POP y proyectos especiales."
+    "twitterDescription": "Piezas en MDF y acrílico para retail, exhibición, material POP y proyectos especiales.",
+    "ogImage": {
+      "src": "/img/subpages/materiales_visuales/A3143_lrg.jpg",
+      "width": 700,
+      "height": 560
+    }
   },
   "ld": {
     "name": "Displays y materiales visuales",

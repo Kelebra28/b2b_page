@@ -9,7 +9,12 @@
     "ogDescription": "Menús, cajas, placas, recuerdos y objetos decorativos con identidad propia.",
     "ogImageAlt": "Grabado en madera personalizado por Laser Inova en CDMX",
     "twitterTitle": "Grabado en Madera en CDMX | Laser Inova",
-    "twitterDescription": "Menús, cajas, placas, recuerdos y objetos decorativos con identidad propia."
+    "twitterDescription": "Menús, cajas, placas, recuerdos y objetos decorativos con identidad propia.",
+    "ogImage": {
+      "src": "/img/subpages/servicios/A2510_lrg.jpg",
+      "width": 700,
+      "height": 560
+    }
   },
   "ld": {
     "name": "Grabado en madera",

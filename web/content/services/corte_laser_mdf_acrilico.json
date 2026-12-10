@@ -9,7 +9,12 @@
     "ogDescription": "Corte láser en MDF y acrílico en CDMX: letreros, displays, exhibidores, cajas y piezas a medida, desde una pieza o por lote. Envíos a todo el país. Cotiza.",
     "ogImageAlt": "Corte láser de piezas en MDF y acrílico por Laser Inova en CDMX",
     "twitterTitle": "Corte Láser en MDF y Acrílico en CDMX | Laser Inova",
-    "twitterDescription": "Corte láser en MDF y acrílico en CDMX: letreros, displays, exhibidores, cajas y piezas a medida, desde una pieza o por lote. Envíos a todo el país. Cotiza."
+    "twitterDescription": "Corte láser en MDF y acrílico en CDMX: letreros, displays, exhibidores, cajas y piezas a medida, desde una pieza o por lote. Envíos a todo el país. Cotiza.",
+    "ogImage": {
+      "src": "/img/subpages/maquinas/maquinas-cnc-cortadora-laser-cnc-laser-1060.webp",
+      "width": 891,
+      "height": 509
+    }
   },
   "ld": {
     "name": "Corte láser en MDF y acrílico",

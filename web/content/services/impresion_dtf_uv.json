@@ -9,7 +9,12 @@
     "ogDescription": "Impresión DTF UV en CDMX: stickers transferibles de hasta 90 × 30 cm para pegar en superficies planas o con poco relieve. Envíos a todo el país. Cotiza.",
     "ogImageAlt": "Ilustración de hojas de stickers DTF UV y piezas con el sticker ya aplicado",
     "twitterTitle": "Impresión DTF UV en CDMX | Stickers para Superficies",
-    "twitterDescription": "Impresión DTF UV en CDMX: stickers transferibles de hasta 90 × 30 cm para pegar en superficies planas o con poco relieve. Envíos a todo el país. Cotiza."
+    "twitterDescription": "Impresión DTF UV en CDMX: stickers transferibles de hasta 90 × 30 cm para pegar en superficies planas o con poco relieve. Envíos a todo el país. Cotiza.",
+    "ogImage": {
+      "src": "/img/subpages/servicios/dtf-uv.webp",
+      "width": 1600,
+      "height": 900
+    }
   },
   "ld": {
     "name": "Impresión DTF UV",

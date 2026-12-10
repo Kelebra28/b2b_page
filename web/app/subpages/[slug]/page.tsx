@@ -23,7 +23,15 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const s = getService(slug);
   if (!s) return {};
   const url = `${siteUrl}${s.path}`;
-  const image = `${siteUrl}/og-laser-inova.png`;
+  // Imagen para compartir: la de la página si es apta (meta.ogImage); si no, la genérica del sitio.
+  const og = s.meta.ogImage;
+  const ext = og?.src.split(".").pop()?.toLowerCase();
+  const image = og
+    ? { url: `${siteUrl}${og.src}`, width: og.width, height: og.height, type: ext === "jpg" || ext === "jpeg" ? "image/jpeg" : `image/${ext}` }
+    : { url: `${siteUrl}/og-laser-inova.png`, width: 1200, height: 630, type: "image/png" };
+  const alt = og ? s.meta.ogImageAlt || s.hero.image?.alt || s.meta.title : "Laser Inova: corte láser, grabado e impresión en CDMX";
+  const ogTitle = s.meta.ogTitle || s.meta.title;
+  const ogDescription = s.meta.ogDescription || s.meta.description;
   return {
     title: s.meta.title,
     description: s.meta.description,
@@ -34,11 +42,16 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       locale: "es_MX",
       siteName: "Laser Inova",
       url,
-      title: s.meta.ogTitle,
-      description: s.meta.ogDescription,
-      images: [{ url: image, width: 1200, height: 630, alt: s.meta.ogImageAlt, type: "image/png" }],
+      title: ogTitle,
+      description: ogDescription,
+      images: [{ ...image, alt }],
     },
-    twitter: { card: "summary_large_image", title: s.meta.twitterTitle, description: s.meta.twitterDescription, images: [image] },
+    twitter: {
+      card: "summary_large_image",
+      title: s.meta.twitterTitle || ogTitle,
+      description: s.meta.twitterDescription || ogDescription,
+      images: [{ url: image.url, alt }],
+    },
   };
 }
 

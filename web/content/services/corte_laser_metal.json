@@ -9,7 +9,12 @@
     "ogDescription": "Servicio de corte láser en metal en CDMX: acero inoxidable, lámina negra y lámina galvanizada. Maquila, celosías, placas y piezas por volumen. Cotiza.",
     "ogImageAlt": "Corte láser industrial de celosías y piezas metálicas por Laser Inova en CDMX",
     "twitterTitle": "Servicio de Corte Láser en Metal en CDMX | Laser Inova",
-    "twitterDescription": "Servicio de corte láser en metal en CDMX: acero inoxidable, lámina negra y lámina galvanizada. Maquila, celosías, placas y piezas por volumen. Cotiza."
+    "twitterDescription": "Servicio de corte láser en metal en CDMX: acero inoxidable, lámina negra y lámina galvanizada. Maquila, celosías, placas y piezas por volumen. Cotiza.",
+    "ogImage": {
+      "src": "/img/blog/grabado-metal-volumen.webp",
+      "width": 1600,
+      "height": 900
+    }
   },
   "ld": {
     "name": "Maquila de corte láser industrial en metal",

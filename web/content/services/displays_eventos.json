@@ -9,7 +9,12 @@
     "ogDescription": "Imprimimos en lona y vinil los gráficos para tus backdrops, banners y stands. No fabricamos estructuras.",
     "ogImageAlt": "",
     "twitterTitle": "",
-    "twitterDescription": ""
+    "twitterDescription": "",
+    "ogImage": {
+      "src": "/img/blog/impresion-campanas-publicitarias-agencias.webp",
+      "width": 1600,
+      "height": 900
+    }
   },
   "ld": {
     "name": "Impresión para backdrops, banners y stands",

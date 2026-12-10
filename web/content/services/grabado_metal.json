@@ -9,7 +9,12 @@
     "ogDescription": "Grabado láser en metal y acero inoxidable en CDMX: termos, bolígrafos, placas y piezas personalizadas. Marca permanente, por pieza o volumen. Cotiza.",
     "ogImageAlt": "Termos personalizados y bolígrafos ejecutivos grabados por Laser Inova en CDMX",
     "twitterTitle": "Grabado Láser en Metal en CDMX | Termos, Placas y Acero",
-    "twitterDescription": "Grabado láser en metal y acero inoxidable en CDMX: termos, bolígrafos, placas y piezas personalizadas. Marca permanente, por pieza o volumen. Cotiza."
+    "twitterDescription": "Grabado láser en metal y acero inoxidable en CDMX: termos, bolígrafos, placas y piezas personalizadas. Marca permanente, por pieza o volumen. Cotiza.",
+    "ogImage": {
+      "src": "/img/subpages/servicios/metal-termo-grabado.webp",
+      "width": 960,
+      "height": 768
+    }
   },
   "ld": {
     "name": "Grabado en metal de promocionales",

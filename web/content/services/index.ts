@@ -57,6 +57,8 @@ export type Service = {
   meta: {
     title: string; description: string; keywords: string; ogTitle: string; ogDescription: string;
     ogImageAlt: string; twitterTitle: string; twitterDescription: string;
+    /** Imagen para compartir (horizontal, ≥600 px de ancho); sin ella se usa la genérica del sitio. */
+    ogImage?: { src: string; width: number; height: number };
   };
   ld: { name: string; serviceType: string; description: string } | null;
   hero: {

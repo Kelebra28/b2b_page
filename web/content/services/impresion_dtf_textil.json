@@ -9,7 +9,12 @@
     "ogDescription": "Playeras, gorras y bolsas de tela con tu diseño en DTF textil para eventos, campañas y merch. Entregamos ya planchado. Cotiza.",
     "ogImageAlt": "Ilustración de una playera, una gorra y una bolsa de tela personalizadas con DTF textil",
     "twitterTitle": "DTF Textil en CDMX | Playeras, Gorras y Bolsas Personalizadas",
-    "twitterDescription": "Playeras, gorras y bolsas de tela con tu diseño en DTF textil para eventos, campañas y merch. Entregamos ya planchado. Cotiza."
+    "twitterDescription": "Playeras, gorras y bolsas de tela con tu diseño en DTF textil para eventos, campañas y merch. Entregamos ya planchado. Cotiza.",
+    "ogImage": {
+      "src": "/img/subpages/servicios/dtf-textil.webp",
+      "width": 1600,
+      "height": 900
+    }
   },
   "ld": {
     "name": "Personalización textil con DTF",

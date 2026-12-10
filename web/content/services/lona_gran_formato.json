@@ -9,7 +9,12 @@
     "ogDescription": "Impresión de lonas en CDMX: lona frontlit en gran formato con tintas ecosolventes, sellado térmico y ojillos. Entregas urgentes, factura y envíos a todo el país.",
     "ogImageAlt": "",
     "twitterTitle": "Impresión de Lonas en CDMX | Lona Frontlit Gran Formato",
-    "twitterDescription": "Impresión de lonas en CDMX: lona frontlit en gran formato con tintas ecosolventes, sellado térmico y ojillos. Entregas urgentes, factura y envíos a todo el país."
+    "twitterDescription": "Impresión de lonas en CDMX: lona frontlit en gran formato con tintas ecosolventes, sellado térmico y ojillos. Entregas urgentes, factura y envíos a todo el país.",
+    "ogImage": {
+      "src": "/img/blog/impresion-lona-gran-formato.webp",
+      "width": 1600,
+      "height": 900
+    }
   },
   "ld": {
     "name": "Impresión de lonas en gran formato",

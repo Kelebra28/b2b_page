@@ -9,7 +9,12 @@
     "ogDescription": "Detalles premium para bodas, aniversarios, branding fino y decoración personalizada.",
     "ogImageAlt": "Grabado en espejos personalizado por Laser Inova en CDMX",
     "twitterTitle": "Grabado en Espejos en CDMX | Laser Inova",
-    "twitterDescription": "Detalles premium para bodas, aniversarios, branding fino y decoración personalizada."
+    "twitterDescription": "Detalles premium para bodas, aniversarios, branding fino y decoración personalizada.",
+    "ogImage": {
+      "src": "/img/subpages/servicios/A3169_lrg.jpg",
+      "width": 700,
+      "height": 560
+    }
   },
   "ld": {
     "name": "Grabado en espejos",

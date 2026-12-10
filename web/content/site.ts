@@ -35,9 +35,20 @@ export const whatsappPerson = {
   href: "https://wa.me/525579398727?text=Hola,%20quiero%20hablar%20con%20una%20persona%20de%20Ventas",
 };
 
+/** Identificador único del negocio en el JSON-LD: los servicios lo referencian para que Google sepa que es la misma entidad. */
+export const businessId = `${siteUrl}/#negocio`;
+export const businessRef = { "@id": businessId };
+
+/** Zona de servicio: atención en CDMX y envíos a todo el país. */
+export const areaServed = [
+  { "@type": "City", name: "Ciudad de México" },
+  { "@type": "Country", name: "México" },
+];
+
 /** JSON-LD del negocio (el teléfono ahora coincide con el visible: +52 55 7939 8727). */
 export const localBusinessLd = {
   "@type": "LocalBusiness",
+  "@id": businessId,
   name: "Laser Inova",
   foundingDate: "2020",
   image: `${siteUrl}/inova_laser_og_ready.png`,
@@ -80,8 +91,8 @@ export const homeLd = {
       "@type": "Service",
       name: "Maquila de corte láser y publicidad gran formato",
       serviceType: "Maquila de corte láser, impresión y soluciones visuales para empresas",
-      provider: { "@type": "LocalBusiness", name: "Laser Inova" },
-      areaServed: { "@type": "City", name: "Ciudad de México" },
+      provider: businessRef,
+      areaServed,
       description:
         "Soluciones para empresas, agencias, eventos y producción de volumen en corte láser, impresión, branding y grabado corporativo.",
     },

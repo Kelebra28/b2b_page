@@ -9,7 +9,12 @@
     "ogDescription": "Soluciones boutique y regalos en cuero, madera y metal para branding fino corporativo.",
     "ogImageAlt": "Regalos empresariales premium y branding fino por Laser Inova en CDMX",
     "twitterTitle": "Regalos Empresariales en CDMX | Laser Inova",
-    "twitterDescription": "Soluciones boutique para fechas especiales, branding fino y regalos empresariales de alto valor percibido."
+    "twitterDescription": "Soluciones boutique para fechas especiales, branding fino y regalos empresariales de alto valor percibido.",
+    "ogImage": {
+      "src": "/img/subpages/regalos_empresariales/A3130_lrg.jpg",
+      "width": 700,
+      "height": 560
+    }
   },
   "ld": {
     "name": "Regalos empresariales y detalles premium",

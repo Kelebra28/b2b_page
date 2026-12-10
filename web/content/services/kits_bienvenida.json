@@ -9,7 +9,12 @@
     "ogDescription": "Kits de bienvenida para empresas en CDMX: termos, plumas, libretas y placas con tu logotipo. Armados para RH, onboarding y eventos. Cotiza por WhatsApp.",
     "ogImageAlt": "Kits de bienvenida corporativos y onboarding para empresas por Laser Inova en CDMX",
     "twitterTitle": "Kits de Bienvenida para Empresas CDMX | Laser Inova",
-    "twitterDescription": "Kits de bienvenida para empresas en CDMX: termos, plumas, libretas y placas con tu logotipo. Armados para RH, onboarding y eventos. Cotiza por WhatsApp."
+    "twitterDescription": "Kits de bienvenida para empresas en CDMX: termos, plumas, libretas y placas con tu logotipo. Armados para RH, onboarding y eventos. Cotiza por WhatsApp.",
+    "ogImage": {
+      "src": "/img/subpages/kits_bienvenida/vida_mia_snack_bar_centrada.jpg",
+      "width": 700,
+      "height": 560
+    }
   },
   "ld": {
     "name": "Kits de bienvenida para empresas",
